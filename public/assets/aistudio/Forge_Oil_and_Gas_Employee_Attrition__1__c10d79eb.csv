@@ -1,0 +1,844 @@
+Employee_ID,Record_Type,Snapshot_Date,Department,Job_Role,Work_Location,Work_Arrangement,Shift_Pattern,Employment_Type,Hire_Date,Tenure_Months,Annual_Salary_CAD,Overtime_Hours_Last_30_Days,Workload_Score,Job_Satisfaction_Score,Work_Life_Balance_Score,Manager_Support_Score,Engagement_Score,Performance_Rating,Training_Hours_Last_90_Days,Absence_Days_Last_90_Days,Months_Since_Last_Promotion,Estimated_Replacement_Cost_CAD,Attrition_Within_90_Days,Exit_Date,Employment_Status
+FG-0001,Historical,2025-01-01,Corporate IT,Systems Engineer,Fort McMurray,Office,Day,Permanent,2021-03-01,46,79000,22,4,1,3,3,58,3,18,0,28,35550,0,,Active at follow-up
+FG-0002,Historical,2024-03-01,Maintenance,Maintenance Technician,Grande Prairie,Field,Night,Permanent,2017-02-01,85,109000,17,4,3,1,2,69,2,47,1,63,49050,0,,Active at follow-up
+FG-0003,Historical,2024-02-01,HSE,Environmental Specialist,Fort McMurray,Field,Day,Permanent,2016-08-01,90,117000,7,3,1,5,5,57,5,4,2,28,52650,1,2024-02-25,Resigned
+FG-0004,Historical,2024-05-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2020-04-01,49,74000,11,3,5,3,5,100,2,21,1,22,33300,0,,Active at follow-up
+FG-0005,Historical,2025-05-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2011-08-01,165,141000,9,2,4,1,5,94,4,4,1,62,63450,0,,Active at follow-up
+FG-0006,Historical,2025-06-01,Finance,Accountant,Calgary,Office,Day,Permanent,2014-03-01,135,73000,30,3,1,4,3,52,3,46,2,16,32850,1,2025-08-09,Resigned
+FG-0007,Historical,2026-02-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2019-09-01,77,133000,9,2,4,1,4,66,5,3,3,0,59850,0,,Active at follow-up
+FG-0008,Historical,2025-06-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2022-06-01,36,103000,18,3,4,4,2,76,5,10,3,28,46350,0,,Active at follow-up
+FG-0009,Historical,2024-03-01,Production,Production Operator,Grande Prairie,Field,Day,Permanent,2012-10-01,137,110000,3,2,3,3,2,63,4,10,2,10,49500,0,,Active at follow-up
+FG-0010,Historical,2025-04-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2012-08-01,152,107000,30,5,3,1,5,47,5,6,1,4,48150,1,2025-04-25,Resigned
+FG-0011,Historical,2024-01-01,Finance,Accountant,Calgary,Office,Day,Permanent,2009-12-01,169,73000,27,5,5,1,1,97,5,40,1,14,32850,1,2024-01-31,Resigned
+FG-0012,Historical,2024-03-01,Finance,Accountant,Grande Prairie,Office,Day,Permanent,2017-11-01,76,121000,25,3,5,2,3,83,2,5,3,36,54450,0,,Active at follow-up
+FG-0013,Historical,2025-09-01,Drilling,Drilling Engineer,Fort McMurray,Field,Rotational,Permanent,2021-09-01,48,145000,20,4,3,3,2,94,3,1,2,16,65250,1,2025-11-03,Resigned
+FG-0014,Historical,2025-10-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2024-03-01,19,81000,24,5,4,5,4,77,3,55,0,19,36450,0,,Active at follow-up
+FG-0015,Historical,2026-01-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Day,Permanent,2013-11-01,146,112000,14,4,3,5,3,65,2,36,3,7,50400,0,,Active at follow-up
+FG-0016,Historical,2026-01-01,Drilling,Rig Technician,Fort McMurray,Field,Night,Permanent,2019-10-01,75,105000,12,3,1,2,5,64,4,17,2,14,47250,0,,Active at follow-up
+FG-0017,Historical,2025-12-01,Engineering,Mechanical Engineer,Fort McMurray,Office,Day,Permanent,2022-11-01,37,102000,24,5,5,3,2,90,4,17,0,37,45900,1,2025-12-20,Resigned
+FG-0018,Historical,2026-03-01,Maintenance,Reliability Engineer,Grande Prairie,Field,Day,Permanent,2015-10-01,125,140000,16,3,4,5,3,44,4,12,2,31,63000,1,2026-03-08,Resigned
+FG-0019,Historical,2025-05-01,Corporate IT,Systems Engineer,Fort McMurray,Office,Day,Permanent,2016-02-01,111,88000,2,3,3,5,2,60,3,49,0,59,39600,0,,Active at follow-up
+FG-0020,Historical,2025-02-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2022-03-01,35,152000,16,3,3,2,1,65,3,29,1,27,68400,0,,Active at follow-up
+FG-0021,Historical,2025-05-01,Maintenance,Maintenance Technician,Grande Prairie,Field,Day,Permanent,2023-06-01,23,135000,0,3,5,4,3,100,3,39,3,2,60750,0,,Active at follow-up
+FG-0022,Historical,2026-07-01,Logistics,Logistics Coordinator,Fort McMurray,Office,Day,Permanent,2013-05-01,158,156000,14,3,3,2,5,71,4,35,1,56,70200,0,,Active at follow-up
+FG-0023,Historical,2025-07-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2019-09-01,70,123000,1,1,3,5,4,74,2,23,2,13,55350,0,,Active at follow-up
+FG-0024,Historical,2024-02-01,Logistics,Supply Chain Analyst,Fort McMurray,Office,Day,Permanent,2009-02-01,180,112000,6,3,5,1,5,82,4,44,3,39,50400,0,,Active at follow-up
+FG-0025,Historical,2026-01-01,Logistics,Logistics Coordinator,Grande Prairie,Office,Day,Permanent,2024-08-01,17,136000,18,4,2,1,3,56,4,42,3,12,61200,1,2026-03-30,Resigned
+FG-0026,Historical,2025-08-01,Production,Process Engineer,Fort McMurray,Field,Rotational,Permanent,2024-09-01,11,152000,21,3,5,5,3,88,3,58,0,2,68400,0,,Active at follow-up
+FG-0027,Historical,2025-04-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Night,Permanent,2024-07-01,9,90000,4,2,5,3,3,89,4,19,1,8,40500,0,,Active at follow-up
+FG-0028,Historical,2024-08-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2012-08-01,144,162000,25,3,2,5,2,84,4,22,5,49,72900,1,2024-08-30,Resigned
+FG-0029,Historical,2024-02-01,Maintenance,Reliability Engineer,Calgary,Field,Rotational,Permanent,2022-03-01,23,101000,22,3,2,2,3,50,4,20,4,6,45450,1,2024-04-04,Resigned
+FG-0030,Historical,2025-09-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Day,Permanent,2017-10-01,95,98000,11,3,4,4,1,96,2,51,4,59,44100,0,,Active at follow-up
+FG-0031,Historical,2025-10-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2016-08-01,110,155000,24,4,4,2,1,43,3,17,2,55,69750,1,2025-11-24,Resigned
+FG-0032,Historical,2024-09-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Night,Permanent,2023-06-01,15,116000,25,4,2,4,2,43,4,32,5,5,52200,1,2024-11-09,Resigned
+FG-0033,Historical,2025-12-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2023-11-01,25,121000,13,4,3,4,4,58,2,13,3,23,54450,0,,Active at follow-up
+FG-0034,Historical,2024-02-01,Finance,Accountant,Calgary,Office,Day,Permanent,2010-04-01,166,117000,26,5,1,5,1,42,3,59,2,34,52650,1,2024-02-23,Resigned
+FG-0035,Historical,2024-01-01,Finance,Financial Analyst,Fort McMurray,Office,Day,Permanent,2018-02-01,71,106000,23,4,4,5,3,78,5,16,3,33,47700,0,,Active at follow-up
+FG-0036,Historical,2026-02-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2020-05-01,69,99000,4,2,2,5,2,47,4,21,1,15,44550,0,,Active at follow-up
+FG-0037,Historical,2025-12-01,HSE,Environmental Specialist,Fort McMurray,Field,Day,Permanent,2016-05-01,115,126000,25,4,2,4,3,45,2,23,1,68,56700,0,,Active at follow-up
+FG-0038,Historical,2024-06-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2013-08-01,130,116000,5,3,3,4,4,68,4,42,1,29,52200,0,,Active at follow-up
+FG-0039,Historical,2026-02-01,Logistics,Supply Chain Analyst,Fort McMurray,Office,Day,Permanent,2020-10-01,64,136000,21,4,1,5,2,53,4,38,2,17,61200,0,,Active at follow-up
+FG-0040,Historical,2025-10-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Day,Permanent,2017-05-01,101,100000,18,4,3,5,5,79,4,20,2,66,45000,0,,Active at follow-up
+FG-0041,Historical,2025-09-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2014-06-01,135,155000,30,4,1,5,3,45,5,9,2,54,69750,1,2025-10-28,Resigned
+FG-0042,Historical,2025-12-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2019-10-01,74,112000,12,3,5,4,4,100,5,45,0,22,50400,0,,Active at follow-up
+FG-0043,Historical,2024-10-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Rotational,Permanent,2024-04-01,6,159000,20,3,3,4,1,38,3,32,3,0,71550,0,,Active at follow-up
+FG-0044,Historical,2024-04-01,Finance,Accountant,Calgary,Office,Day,Permanent,2010-11-01,161,105000,17,3,3,1,5,78,4,29,0,50,47250,1,2024-04-13,Resigned
+FG-0045,Historical,2024-07-01,Maintenance,Reliability Engineer,Grande Prairie,Field,Night,Permanent,2016-08-01,95,151000,7,3,5,1,4,84,5,24,2,72,67950,0,,Active at follow-up
+FG-0046,Historical,2024-10-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2012-11-01,143,161000,25,4,3,5,2,63,5,26,0,72,72450,0,,Active at follow-up
+FG-0047,Historical,2026-06-01,Maintenance,Reliability Engineer,Grande Prairie,Field,Rotational,Permanent,2013-02-01,160,112000,15,3,2,5,1,83,4,53,0,43,50400,0,,Active at follow-up
+FG-0048,Historical,2024-03-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2009-04-01,179,118000,18,4,5,4,3,83,5,43,3,14,53100,0,,Active at follow-up
+FG-0049,Historical,2025-10-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2013-01-01,153,111000,20,4,4,1,4,68,2,26,1,38,49950,1,2025-12-27,Resigned
+FG-0050,Historical,2025-11-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2014-03-01,140,105000,16,3,5,2,3,84,2,25,3,47,47250,1,2026-01-04,Resigned
+FG-0051,Historical,2026-04-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2022-03-01,49,135000,25,4,3,1,3,74,5,45,4,31,60750,1,2026-06-08,Resigned
+FG-0052,Historical,2024-02-01,HSE,Environmental Specialist,Fort McMurray,Field,Day,Permanent,2022-06-01,20,94000,7,3,4,5,1,85,3,51,1,16,42300,0,,Active at follow-up
+FG-0053,Historical,2025-11-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2019-09-01,74,152000,24,3,2,3,1,57,4,2,2,68,68400,1,2026-01-28,Resigned
+FG-0054,Historical,2025-05-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2019-03-01,74,86000,0,2,3,3,1,68,2,28,1,36,38700,0,,Active at follow-up
+FG-0055,Historical,2025-05-01,Production,Production Operator,Grande Prairie,Field,Rotational,Permanent,2014-03-01,134,102000,27,3,2,3,3,54,3,44,2,3,45900,0,,Active at follow-up
+FG-0056,Historical,2026-04-01,Drilling,Rig Technician,Grande Prairie,Field,Night,Permanent,2024-01-01,27,141000,4,3,2,4,5,62,5,38,0,17,63450,0,,Active at follow-up
+FG-0057,Historical,2024-06-01,Logistics,Supply Chain Analyst,Grande Prairie,Office,Day,Permanent,2023-05-01,13,160000,30,4,5,4,3,94,2,50,2,5,72000,0,,Active at follow-up
+FG-0058,Historical,2026-03-01,Engineering,Project Engineer,Grande Prairie,Office,Day,Permanent,2018-07-01,92,80000,0,1,3,5,2,73,4,47,4,36,36000,1,2026-05-18,Resigned
+FG-0059,Historical,2026-04-01,Human Resources,Recruitment Specialist,Fort McMurray,Office,Day,Permanent,2024-08-01,20,75000,0,2,3,4,5,61,2,14,1,3,33750,0,,Active at follow-up
+FG-0060,Historical,2025-05-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2016-08-01,105,85000,6,3,4,1,2,99,3,40,0,44,38250,0,,Active at follow-up
+FG-0061,Historical,2024-10-01,Corporate IT,IT Analyst,Fort McMurray,Office,Day,Permanent,2017-08-01,86,110000,6,3,1,2,4,51,3,33,4,3,49500,0,,Active at follow-up
+FG-0062,Historical,2024-02-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2019-12-01,50,90000,30,4,5,4,3,70,5,58,3,29,40500,0,,Active at follow-up
+FG-0063,Historical,2026-05-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2022-01-01,52,136000,14,4,3,4,4,78,2,28,3,6,61200,1,2026-06-03,Resigned
+FG-0064,Historical,2026-05-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2012-09-01,164,129000,1,3,1,1,3,60,3,50,1,64,58050,0,,Active at follow-up
+FG-0065,Historical,2024-03-01,Corporate IT,IT Analyst,Grande Prairie,Office,Day,Permanent,2017-11-01,76,73000,26,4,3,3,1,51,4,57,2,11,32850,1,2024-05-18,Resigned
+FG-0066,Historical,2024-11-01,Production,Process Engineer,Grande Prairie,Field,Night,Permanent,2012-12-01,143,79000,14,2,1,4,4,33,4,56,0,10,35550,0,,Active at follow-up
+FG-0067,Historical,2025-12-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2011-01-01,179,90000,18,4,5,4,4,87,4,7,1,62,40500,1,2026-01-18,Resigned
+FG-0068,Historical,2025-03-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2019-07-01,68,130000,7,3,5,5,5,87,5,13,4,34,58500,0,,Active at follow-up
+FG-0069,Historical,2025-10-01,Production,Process Engineer,Fort McMurray,Field,Day,Permanent,2014-05-01,137,116000,8,2,4,1,1,76,2,27,3,52,52200,1,2025-10-29,Resigned
+FG-0070,Historical,2024-03-01,Production,Production Operator,Grande Prairie,Field,Rotational,Permanent,2011-02-01,157,86000,0,1,4,4,3,66,4,52,6,52,38700,0,,Active at follow-up
+FG-0071,Historical,2026-06-01,Production,Production Operator,Grande Prairie,Field,Day,Permanent,2020-02-01,76,130000,20,4,4,2,3,49,4,9,2,44,58500,0,,Active at follow-up
+FG-0072,Historical,2024-08-01,Finance,Accountant,Calgary,Office,Day,Permanent,2018-01-01,79,157000,3,3,4,5,4,100,5,43,1,68,70650,0,,Active at follow-up
+FG-0073,Historical,2024-12-01,Drilling,Drilling Engineer,Fort McMurray,Field,Night,Permanent,2016-08-01,100,82000,14,3,2,5,3,46,3,18,3,33,36900,0,,Active at follow-up
+FG-0074,Historical,2025-09-01,Production,Production Operator,Fort McMurray,Field,Rotational,Permanent,2018-09-01,84,77000,7,2,4,1,1,74,3,18,3,14,34650,0,,Active at follow-up
+FG-0075,Historical,2024-06-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2019-06-01,60,141000,17,5,3,1,4,77,4,19,2,24,63450,1,2024-06-16,Resigned
+FG-0076,Historical,2025-08-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2013-01-01,151,136000,29,4,2,2,4,38,3,27,1,68,61200,0,,Active at follow-up
+FG-0077,Historical,2024-10-01,Production,Production Operator,Fort McMurray,Field,Day,Permanent,2016-11-01,95,137000,18,3,2,3,4,67,4,13,1,31,61650,0,,Active at follow-up
+FG-0078,Historical,2024-08-01,HSE,Safety Advisor,Grande Prairie,Field,Night,Permanent,2018-05-01,75,156000,27,5,2,1,2,61,3,34,1,60,70200,1,2024-09-23,Resigned
+FG-0079,Historical,2026-07-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2012-05-01,170,106000,16,4,1,3,1,28,2,38,1,71,47700,1,2026-09-10,Resigned
+FG-0080,Historical,2026-07-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Day,Permanent,2018-03-01,100,117000,5,2,2,5,1,38,5,18,3,46,52650,0,,Active at follow-up
+FG-0081,Historical,2024-07-01,HSE,Safety Advisor,Calgary,Field,Night,Permanent,2010-11-01,164,104000,28,4,4,2,3,85,3,20,2,50,46800,1,2024-09-27,Resigned
+FG-0082,Historical,2026-05-01,Finance,Financial Analyst,Grande Prairie,Office,Day,Permanent,2015-10-01,127,147000,10,4,1,3,1,45,2,54,1,64,66150,1,2026-05-27,Resigned
+FG-0083,Historical,2025-09-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2019-04-01,77,164000,28,4,1,5,5,40,4,31,1,65,73800,1,2025-10-24,Resigned
+FG-0084,Historical,2025-01-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2022-04-01,33,158000,29,4,3,1,1,48,2,43,4,30,71100,1,2025-02-12,Resigned
+FG-0085,Historical,2025-02-01,HSE,Safety Advisor,Fort McMurray,Field,Rotational,Permanent,2019-07-01,67,159000,1,2,1,3,1,63,4,18,2,32,71550,0,,Active at follow-up
+FG-0086,Historical,2026-07-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2015-07-01,132,108000,24,4,5,2,3,85,4,58,3,69,48600,0,,Active at follow-up
+FG-0087,Historical,2026-02-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2021-12-01,50,103000,7,2,4,1,1,74,5,12,0,20,46350,0,,Active at follow-up
+FG-0088,Historical,2025-02-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Night,Permanent,2024-06-01,8,124000,3,1,1,3,4,35,5,24,2,3,55800,0,,Active at follow-up
+FG-0089,Historical,2024-05-01,Finance,Accountant,Calgary,Office,Day,Permanent,2017-09-01,80,151000,30,5,3,3,1,81,5,6,2,26,67950,0,,Active at follow-up
+FG-0090,Historical,2024-07-01,Production,Production Operator,Grande Prairie,Field,Rotational,Permanent,2012-12-01,139,144000,1,2,5,2,3,100,3,30,4,19,64800,0,,Active at follow-up
+FG-0091,Historical,2026-05-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2022-07-01,46,136000,13,2,4,2,4,100,5,58,3,26,61200,0,,Active at follow-up
+FG-0092,Historical,2026-04-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2022-09-01,43,153000,16,3,1,2,2,52,5,52,1,11,68850,0,,Active at follow-up
+FG-0093,Historical,2026-06-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2022-02-01,52,111000,27,4,5,2,4,95,2,40,3,1,49950,0,,Active at follow-up
+FG-0094,Historical,2025-02-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2017-08-01,90,147000,2,3,1,4,2,41,4,20,2,59,66150,1,2025-05-02,Resigned
+FG-0095,Historical,2025-02-01,Maintenance,Maintenance Technician,Grande Prairie,Field,Rotational,Permanent,2022-12-01,26,142000,30,4,3,1,2,64,3,20,1,13,63900,1,2025-04-28,Resigned
+FG-0096,Historical,2024-08-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2011-02-01,162,106000,20,4,3,2,2,32,3,9,3,72,47700,0,,Active at follow-up
+FG-0097,Historical,2025-08-01,Drilling,Drilling Engineer,Fort McMurray,Field,Day,Permanent,2017-06-01,98,141000,2,2,3,1,4,51,5,1,0,39,63450,0,,Active at follow-up
+FG-0098,Historical,2025-08-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2018-12-01,80,132000,25,3,2,1,5,56,5,21,4,38,59400,1,2025-10-02,Resigned
+FG-0099,Historical,2025-04-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2021-04-01,48,164000,29,5,2,4,4,47,2,60,4,23,73800,1,2025-05-14,Resigned
+FG-0100,Historical,2024-02-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2019-12-01,50,155000,12,3,2,3,3,61,2,47,1,4,69750,1,2024-02-19,Resigned
+FG-0101,Historical,2026-05-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2023-01-01,40,144000,11,3,2,1,1,46,4,0,2,11,64800,1,2026-07-26,Resigned
+FG-0102,Historical,2026-02-01,HSE,Environmental Specialist,Fort McMurray,Field,Rotational,Permanent,2017-06-01,104,159000,25,3,2,3,5,34,5,2,5,72,71550,1,2026-02-14,Resigned
+FG-0103,Historical,2025-12-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2013-03-01,153,104000,19,4,5,2,5,100,4,5,2,46,46800,0,,Active at follow-up
+FG-0104,Historical,2024-12-01,Human Resources,Recruitment Specialist,Fort McMurray,Office,Day,Permanent,2024-04-01,8,130000,6,2,2,5,2,58,4,59,4,1,58500,0,,Active at follow-up
+FG-0105,Historical,2024-06-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Day,Permanent,2021-08-01,34,118000,18,4,5,4,4,100,3,24,6,13,53100,0,,Active at follow-up
+FG-0106,Historical,2026-06-01,Human Resources,HR Advisor,Fort McMurray,Office,Day,Permanent,2020-10-01,68,112000,10,3,1,3,3,41,3,51,1,31,50400,0,,Active at follow-up
+FG-0107,Historical,2026-02-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Rotational,Permanent,2017-09-01,101,134000,25,3,4,5,3,77,4,29,1,53,60300,1,2026-03-27,Resigned
+FG-0108,Historical,2024-07-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2023-06-01,13,151000,7,3,4,1,5,95,3,54,4,0,67950,0,,Active at follow-up
+FG-0109,Historical,2024-05-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2009-05-01,180,105000,12,2,5,1,5,76,4,20,1,2,47250,0,,Active at follow-up
+FG-0110,Historical,2024-05-01,Maintenance,Reliability Engineer,Grande Prairie,Field,Rotational,Permanent,2021-10-01,31,104000,6,3,4,1,3,89,2,60,0,3,46800,0,,Active at follow-up
+FG-0111,Historical,2026-02-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2025-08-01,6,164000,25,4,1,4,2,25,5,49,3,3,73800,1,2026-03-23,Resigned
+FG-0112,Historical,2024-06-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2016-12-01,90,124000,9,3,1,3,4,52,3,10,1,6,55800,0,,Active at follow-up
+FG-0113,Historical,2025-04-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2015-01-01,123,148000,3,1,2,3,3,65,2,36,0,0,66600,0,,Active at follow-up
+FG-0114,Historical,2026-07-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2014-03-01,148,128000,16,4,5,1,2,96,4,16,3,0,57600,0,,Active at follow-up
+FG-0115,Historical,2025-03-01,Production,Process Engineer,Fort McMurray,Field,Night,Permanent,2017-09-01,90,114000,26,3,2,1,2,56,5,60,2,60,51300,1,2025-04-09,Resigned
+FG-0116,Historical,2025-03-01,Engineering,Mechanical Engineer,Grande Prairie,Office,Day,Permanent,2015-12-01,111,73000,5,3,5,1,3,85,3,54,4,70,32850,0,,Active at follow-up
+FG-0117,Historical,2024-06-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2014-09-01,117,95000,8,2,5,5,4,95,3,15,0,67,42750,0,,Active at follow-up
+FG-0118,Historical,2026-01-01,HSE,Safety Advisor,Fort McMurray,Field,Night,Permanent,2013-05-01,152,152000,3,3,1,4,1,40,4,34,1,57,68400,1,2026-02-23,Resigned
+FG-0119,Historical,2025-07-01,Maintenance,Maintenance Technician,Grande Prairie,Field,Night,Permanent,2013-03-01,148,86000,16,3,1,4,3,56,4,20,5,7,38700,0,,Active at follow-up
+FG-0120,Historical,2026-06-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2013-05-01,157,77000,23,4,1,2,4,66,2,25,2,38,34650,1,2026-06-18,Resigned
+FG-0121,Historical,2026-05-01,Engineering,Mechanical Engineer,Grande Prairie,Office,Day,Permanent,2017-07-01,106,121000,21,3,3,4,2,71,4,13,1,36,54450,0,,Active at follow-up
+FG-0122,Historical,2024-03-01,Finance,Accountant,Calgary,Office,Day,Permanent,2010-01-01,170,77000,1,2,4,2,4,97,5,22,2,37,34650,0,,Active at follow-up
+FG-0123,Historical,2025-03-01,HSE,Safety Advisor,Fort McMurray,Field,Rotational,Permanent,2012-11-01,148,104000,20,4,3,2,5,87,4,56,0,45,46800,1,2025-04-14,Resigned
+FG-0124,Historical,2024-12-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2011-10-01,158,119000,15,2,4,5,3,83,2,29,1,1,53550,0,,Active at follow-up
+FG-0125,Historical,2026-02-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2016-09-01,113,96000,8,3,1,1,3,35,5,28,2,5,43200,1,2026-03-21,Resigned
+FG-0126,Historical,2024-11-01,Production,Process Engineer,Grande Prairie,Field,Night,Permanent,2012-10-01,145,153000,7,2,2,1,3,26,5,21,3,20,68850,0,,Active at follow-up
+FG-0127,Historical,2026-06-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Night,Permanent,2024-05-01,25,100000,29,5,5,4,1,92,5,13,0,1,45000,0,,Active at follow-up
+FG-0128,Historical,2025-07-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Rotational,Permanent,2024-06-01,13,117000,5,2,4,5,1,74,5,19,1,0,52650,0,,Active at follow-up
+FG-0129,Historical,2024-04-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2017-09-01,79,128000,1,3,2,2,3,48,2,28,0,31,57600,0,,Active at follow-up
+FG-0130,Historical,2024-12-01,Drilling,Rig Technician,Fort McMurray,Field,Rotational,Permanent,2022-08-01,28,116000,20,4,3,1,3,77,4,3,1,28,52200,1,2025-01-16,Resigned
+FG-0131,Historical,2024-09-01,Production,Process Engineer,Fort McMurray,Field,Night,Permanent,2010-09-01,168,127000,17,3,2,1,2,56,3,34,1,47,57150,0,,Active at follow-up
+FG-0132,Historical,2025-02-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Day,Permanent,2023-11-01,15,108000,28,5,3,5,2,49,5,52,0,15,48600,0,,Active at follow-up
+FG-0133,Historical,2025-10-01,Production,Production Operator,Grande Prairie,Field,Rotational,Permanent,2024-03-01,19,112000,16,3,3,1,5,48,2,48,1,4,50400,0,,Active at follow-up
+FG-0134,Historical,2025-05-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Night,Permanent,2019-04-01,73,117000,8,3,4,2,2,69,4,54,2,37,52650,0,,Active at follow-up
+FG-0135,Historical,2024-08-01,Logistics,Logistics Coordinator,Grande Prairie,Office,Day,Permanent,2014-11-01,117,81000,27,4,3,5,4,57,4,22,5,3,36450,0,,Active at follow-up
+FG-0136,Historical,2026-05-01,HSE,Environmental Specialist,Grande Prairie,Field,Day,Permanent,2020-01-01,76,96000,24,4,4,5,4,100,4,45,3,10,43200,0,,Active at follow-up
+FG-0137,Historical,2025-06-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2024-04-01,14,152000,4,2,5,3,3,87,3,51,2,5,68400,0,,Active at follow-up
+FG-0138,Historical,2025-08-01,HSE,Safety Advisor,Grande Prairie,Field,Day,Permanent,2015-01-01,127,104000,26,5,4,4,2,57,3,49,1,21,46800,0,,Active at follow-up
+FG-0139,Historical,2026-03-01,Drilling,Drilling Engineer,Fort McMurray,Field,Rotational,Permanent,2023-03-01,36,123000,14,3,3,5,5,42,5,40,2,33,55350,0,,Active at follow-up
+FG-0140,Historical,2026-05-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2024-01-01,28,85000,17,4,1,4,2,48,3,26,2,20,38250,1,2026-06-21,Resigned
+FG-0141,Historical,2026-03-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2021-04-01,59,163000,4,2,2,2,4,62,3,24,5,42,73350,0,,Active at follow-up
+FG-0142,Historical,2025-04-01,Finance,Accountant,Calgary,Office,Day,Permanent,2017-03-01,97,100000,0,2,4,1,2,88,2,15,1,41,45000,0,,Active at follow-up
+FG-0143,Historical,2025-05-01,Production,Process Engineer,Grande Prairie,Field,Night,Permanent,2021-04-01,49,128000,4,2,2,1,1,63,2,38,2,12,57600,0,,Active at follow-up
+FG-0144,Historical,2024-01-01,Drilling,Drilling Engineer,Grande Prairie,Field,Night,Permanent,2017-11-01,74,119000,26,5,1,3,3,68,5,11,1,53,53550,0,,Active at follow-up
+FG-0145,Historical,2026-05-01,Drilling,Rig Technician,Grande Prairie,Field,Day,Permanent,2017-11-01,102,78000,24,4,1,2,5,41,2,9,3,56,35100,1,2026-05-25,Resigned
+FG-0146,Historical,2024-10-01,Production,Production Operator,Fort McMurray,Field,Day,Permanent,2019-04-01,66,161000,3,1,2,2,4,74,5,16,4,34,72450,0,,Active at follow-up
+FG-0147,Historical,2025-11-01,Production,Process Engineer,Fort McMurray,Field,Rotational,Permanent,2016-02-01,117,140000,8,4,5,2,2,91,4,34,1,19,63000,0,,Active at follow-up
+FG-0148,Historical,2024-07-01,Finance,Accountant,Calgary,Office,Day,Permanent,2023-09-01,10,72000,19,3,2,5,4,54,3,41,1,7,32400,0,,Active at follow-up
+FG-0149,Historical,2024-08-01,HSE,Environmental Specialist,Grande Prairie,Field,Rotational,Permanent,2012-12-01,140,90000,8,3,4,2,3,71,3,34,2,43,40500,0,,Active at follow-up
+FG-0150,Historical,2026-04-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2025-04-01,12,116000,8,2,3,1,5,66,4,29,1,4,52200,0,,Active at follow-up
+FG-0151,Historical,2026-05-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2021-03-01,62,87000,16,3,5,5,1,90,4,26,1,37,39150,0,,Active at follow-up
+FG-0152,Historical,2025-05-01,Drilling,Rig Technician,Grande Prairie,Field,Rotational,Permanent,2020-01-01,64,92000,0,2,4,3,3,54,3,36,4,58,41400,0,,Active at follow-up
+FG-0153,Historical,2024-08-01,Finance,Accountant,Calgary,Office,Day,Permanent,2023-03-01,17,93000,26,4,4,1,5,72,3,36,1,3,41850,0,,Active at follow-up
+FG-0154,Historical,2024-08-01,Production,Process Engineer,Fort McMurray,Field,Night,Permanent,2012-11-01,141,99000,14,2,3,2,4,39,5,51,1,55,44550,1,2024-09-26,Resigned
+FG-0155,Historical,2025-01-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2020-06-01,55,160000,13,3,1,3,3,81,4,48,4,28,72000,0,,Active at follow-up
+FG-0156,Historical,2025-09-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2019-06-01,75,115000,22,4,3,4,1,82,3,28,1,22,51750,0,,Active at follow-up
+FG-0157,Historical,2025-08-01,Production,Production Operator,Calgary,Field,Day,Permanent,2011-06-01,170,141000,20,3,3,5,1,68,5,16,1,72,63450,0,,Active at follow-up
+FG-0158,Historical,2024-01-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2019-07-01,54,88000,10,3,2,2,3,49,4,14,2,8,39600,0,,Active at follow-up
+FG-0159,Historical,2025-11-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2013-08-01,147,158000,23,4,3,2,1,68,2,53,0,24,71100,0,,Active at follow-up
+FG-0160,Historical,2025-04-01,Drilling,Rig Technician,Grande Prairie,Field,Day,Permanent,2014-09-01,127,91000,2,3,2,2,1,56,4,9,3,61,40950,0,,Active at follow-up
+FG-0161,Historical,2024-07-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2017-11-01,80,119000,11,3,5,5,2,99,3,15,1,56,53550,1,2024-07-08,Resigned
+FG-0162,Historical,2025-06-01,HSE,Safety Advisor,Fort McMurray,Field,Day,Permanent,2022-01-01,41,146000,15,3,1,5,3,26,3,6,2,17,65700,0,,Active at follow-up
+FG-0163,Historical,2026-03-01,Corporate IT,Systems Engineer,Grande Prairie,Office,Day,Permanent,2014-01-01,146,82000,18,4,1,5,4,57,2,33,4,9,36900,0,,Active at follow-up
+FG-0164,Historical,2024-09-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2017-11-01,82,93000,29,4,1,5,1,39,3,10,3,52,41850,1,2024-11-11,Resigned
+FG-0165,Historical,2025-01-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2023-11-01,14,97000,28,5,4,3,4,90,5,29,1,13,43650,0,,Active at follow-up
+FG-0166,Historical,2024-06-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2014-07-01,119,99000,13,3,5,2,4,89,3,52,5,50,44550,0,,Active at follow-up
+FG-0167,Historical,2024-12-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2013-11-01,133,82000,15,5,4,5,4,73,5,13,3,56,36900,0,,Active at follow-up
+FG-0168,Historical,2025-06-01,Maintenance,Reliability Engineer,Calgary,Field,Rotational,Permanent,2023-04-01,26,113000,22,4,4,2,5,95,2,22,0,10,50850,1,2025-06-11,Resigned
+FG-0169,Historical,2025-11-01,Engineering,Project Engineer,Fort McMurray,Office,Day,Permanent,2011-10-01,169,142000,26,3,3,2,3,56,2,15,1,3,63900,0,,Active at follow-up
+FG-0170,Historical,2024-12-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Night,Permanent,2014-03-01,129,92000,14,3,3,2,5,49,5,13,3,30,41400,0,,Active at follow-up
+FG-0171,Historical,2025-10-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Day,Permanent,2023-02-01,32,126000,14,3,1,4,4,20,5,6,4,28,56700,1,2025-11-17,Resigned
+FG-0172,Historical,2025-10-01,Engineering,Project Engineer,Grande Prairie,Office,Day,Permanent,2023-05-01,29,96000,0,2,5,4,2,96,2,55,3,16,43200,0,,Active at follow-up
+FG-0173,Historical,2026-07-01,Production,Process Engineer,Fort McMurray,Field,Day,Permanent,2025-06-01,13,142000,12,2,2,3,1,59,5,51,1,8,63900,0,,Active at follow-up
+FG-0174,Historical,2025-05-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2016-03-01,110,85000,29,5,5,2,1,83,3,15,3,55,38250,0,,Active at follow-up
+FG-0175,Historical,2026-07-01,Maintenance,Maintenance Technician,Grande Prairie,Field,Rotational,Permanent,2019-08-01,83,130000,0,2,3,5,5,68,5,57,1,12,58500,0,,Active at follow-up
+FG-0176,Historical,2026-03-01,Drilling,Drilling Engineer,Grande Prairie,Field,Night,Permanent,2022-09-01,42,142000,3,4,4,3,4,47,3,48,0,0,63900,0,,Active at follow-up
+FG-0177,Historical,2025-04-01,Finance,Accountant,Calgary,Office,Day,Permanent,2013-02-01,146,92000,28,4,5,5,3,78,3,18,1,30,41400,0,,Active at follow-up
+FG-0178,Historical,2024-08-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2012-10-01,142,94000,20,3,3,2,4,92,5,55,1,20,42300,0,,Active at follow-up
+FG-0179,Historical,2024-05-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2013-02-01,135,153000,15,2,3,3,1,76,4,20,4,63,68850,0,,Active at follow-up
+FG-0180,Historical,2026-06-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Day,Permanent,2019-12-01,78,148000,4,2,1,2,4,40,5,50,4,67,66600,1,2026-07-11,Resigned
+FG-0181,Historical,2025-06-01,Engineering,Project Engineer,Fort McMurray,Office,Day,Permanent,2013-09-01,141,127000,20,4,2,3,5,58,2,20,2,44,57150,0,,Active at follow-up
+FG-0182,Historical,2025-02-01,Maintenance,Maintenance Technician,Grande Prairie,Field,Day,Permanent,2021-09-01,41,133000,3,2,1,4,2,28,4,53,2,14,59850,1,2025-04-07,Resigned
+FG-0183,Historical,2024-10-01,Production,Process Engineer,Grande Prairie,Field,Day,Permanent,2021-02-01,44,104000,17,2,4,4,2,72,2,28,4,19,46800,0,,Active at follow-up
+FG-0184,Historical,2026-02-01,Finance,Accountant,Grande Prairie,Office,Day,Permanent,2012-12-01,158,152000,23,5,5,2,3,100,4,5,2,35,68400,0,,Active at follow-up
+FG-0185,Historical,2024-05-01,Finance,Accountant,Calgary,Office,Day,Permanent,2009-09-01,176,121000,16,4,3,5,4,77,3,35,2,49,54450,0,,Active at follow-up
+FG-0186,Historical,2024-01-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2019-09-01,52,155000,20,3,2,1,2,58,3,27,6,24,69750,1,2024-03-09,Resigned
+FG-0187,Historical,2025-07-01,Production,Production Operator,Grande Prairie,Field,Night,Permanent,2016-08-01,107,105000,9,3,1,1,1,47,3,13,0,15,47250,1,2025-09-15,Resigned
+FG-0188,Historical,2025-04-01,HSE,Safety Advisor,Fort McMurray,Field,Night,Permanent,2012-04-01,156,150000,11,3,3,2,1,80,5,30,2,72,67500,0,,Active at follow-up
+FG-0189,Historical,2024-07-01,HSE,Safety Advisor,Fort McMurray,Field,Day,Permanent,2020-07-01,48,164000,18,4,2,2,5,35,3,46,3,34,73800,0,,Active at follow-up
+FG-0190,Historical,2024-12-01,Human Resources,Recruitment Specialist,Grande Prairie,Office,Day,Permanent,2016-01-01,107,83000,0,3,5,3,3,72,2,22,2,43,37350,0,,Active at follow-up
+FG-0191,Historical,2024-03-01,Finance,Accountant,Calgary,Office,Day,Permanent,2020-04-01,47,90000,8,3,5,4,5,94,4,40,1,34,40500,0,,Active at follow-up
+FG-0192,Historical,2026-07-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2019-11-01,80,106000,3,2,4,2,4,100,3,54,2,67,47700,0,,Active at follow-up
+FG-0193,Historical,2024-07-01,HSE,Environmental Specialist,Fort McMurray,Field,Day,Permanent,2020-10-01,45,84000,29,4,4,1,3,72,2,51,1,21,37800,0,,Active at follow-up
+FG-0194,Historical,2026-01-01,Drilling,Rig Technician,Grande Prairie,Field,Night,Permanent,2021-05-01,56,145000,6,3,5,1,1,87,2,22,4,32,65250,0,,Active at follow-up
+FG-0195,Historical,2026-01-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2013-09-01,148,125000,27,4,4,1,4,87,5,43,1,21,56250,1,2026-03-14,Resigned
+FG-0196,Historical,2026-02-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2015-04-01,130,140000,1,2,3,1,5,67,2,18,3,43,63000,0,,Active at follow-up
+FG-0197,Historical,2025-03-01,Production,Production Operator,Fort McMurray,Field,Rotational,Permanent,2022-10-01,29,138000,11,5,1,4,2,42,4,29,1,24,62100,0,,Active at follow-up
+FG-0198,Historical,2026-01-01,Engineering,Mechanical Engineer,Grande Prairie,Office,Day,Permanent,2012-05-01,164,152000,9,3,2,3,3,54,2,44,0,49,68400,0,,Active at follow-up
+FG-0199,Historical,2025-03-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2018-01-01,86,107000,1,1,1,1,4,50,3,20,2,20,48150,0,,Active at follow-up
+FG-0200,Historical,2026-02-01,HSE,Environmental Specialist,Fort McMurray,Field,Rotational,Permanent,2025-06-01,8,135000,22,5,1,4,5,40,4,2,4,7,60750,0,,Active at follow-up
+FG-0201,Historical,2026-05-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2018-08-01,93,144000,20,4,3,2,1,81,3,53,0,30,64800,0,,Active at follow-up
+FG-0202,Historical,2024-09-01,Finance,Financial Analyst,Grande Prairie,Office,Day,Permanent,2011-11-01,154,149000,30,5,2,2,2,74,2,59,2,65,67050,1,2024-11-20,Resigned
+FG-0203,Historical,2024-05-01,HSE,Environmental Specialist,Grande Prairie,Field,Rotational,Permanent,2022-08-01,21,136000,26,4,4,4,2,79,2,59,3,4,61200,0,,Active at follow-up
+FG-0204,Historical,2026-04-01,Drilling,Drilling Engineer,Grande Prairie,Field,Night,Permanent,2016-08-01,116,137000,27,4,5,4,2,80,2,23,1,63,61650,1,2026-06-15,Resigned
+FG-0205,Historical,2025-10-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Night,Permanent,2016-12-01,106,153000,20,3,1,1,5,43,3,5,1,18,68850,0,,Active at follow-up
+FG-0206,Historical,2024-10-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2018-12-01,70,141000,1,2,4,5,4,70,3,25,5,16,63450,0,,Active at follow-up
+FG-0207,Historical,2025-12-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2022-08-01,40,91000,3,3,4,4,2,64,4,16,3,23,40950,0,,Active at follow-up
+FG-0208,Historical,2026-04-01,Corporate IT,IT Analyst,Grande Prairie,Office,Day,Permanent,2024-05-01,23,101000,20,3,2,3,1,65,4,47,2,8,45450,1,2026-05-03,Resigned
+FG-0209,Historical,2026-01-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2018-03-01,94,72000,26,5,2,5,3,47,2,54,1,67,32400,1,2026-01-13,Resigned
+FG-0210,Historical,2024-08-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2023-08-01,12,91000,19,4,3,2,3,43,5,34,1,3,40950,0,,Active at follow-up
+FG-0211,Historical,2024-04-01,Maintenance,Maintenance Technician,Grande Prairie,Field,Night,Permanent,2022-08-01,20,84000,15,4,5,5,2,87,2,30,1,12,37800,0,,Active at follow-up
+FG-0212,Historical,2025-06-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Rotational,Permanent,2022-01-01,41,96000,20,3,4,5,4,77,4,44,1,35,43200,0,,Active at follow-up
+FG-0213,Historical,2024-01-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2010-09-01,160,111000,18,2,1,5,4,49,3,53,1,8,49950,0,,Active at follow-up
+FG-0214,Historical,2025-07-01,HSE,Safety Advisor,Fort McMurray,Field,Day,Permanent,2011-12-01,163,125000,7,3,1,5,5,51,5,19,1,44,56250,0,,Active at follow-up
+FG-0215,Historical,2026-04-01,Drilling,Rig Technician,Grande Prairie,Field,Night,Permanent,2012-10-01,162,115000,19,3,1,4,5,55,3,37,2,46,51750,1,2026-04-10,Resigned
+FG-0216,Historical,2025-09-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2021-07-01,50,154000,1,1,2,1,3,70,5,16,2,27,69300,0,,Active at follow-up
+FG-0217,Historical,2024-12-01,Drilling,Rig Technician,Fort McMurray,Field,Night,Permanent,2021-03-01,45,136000,4,2,2,5,2,38,2,16,2,32,61200,0,,Active at follow-up
+FG-0218,Historical,2024-10-01,Drilling,Drilling Engineer,Fort McMurray,Field,Rotational,Permanent,2014-01-01,129,157000,22,4,1,5,5,71,5,18,4,6,70650,1,2024-12-21,Resigned
+FG-0219,Historical,2025-11-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2020-03-01,68,91000,28,4,2,2,4,60,2,20,3,29,40950,0,,Active at follow-up
+FG-0220,Historical,2025-02-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Day,Permanent,2021-03-01,47,118000,11,2,5,1,1,100,2,39,3,44,53100,1,2025-04-13,Resigned
+FG-0221,Historical,2026-04-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Night,Permanent,2025-05-01,11,92000,24,5,3,1,3,75,4,53,1,2,41400,0,,Active at follow-up
+FG-0222,Historical,2024-01-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2011-03-01,154,111000,5,2,3,3,2,57,4,31,2,36,49950,0,,Active at follow-up
+FG-0223,Historical,2026-03-01,Engineering,Project Engineer,Fort McMurray,Office,Day,Permanent,2016-01-01,122,134000,19,3,2,3,1,61,5,10,3,32,60300,0,,Active at follow-up
+FG-0224,Historical,2025-06-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2024-07-01,11,150000,10,2,2,5,1,59,2,50,4,0,67500,0,,Active at follow-up
+FG-0225,Historical,2026-07-01,Corporate IT,IT Analyst,Fort McMurray,Office,Day,Permanent,2023-06-01,37,80000,13,3,1,5,3,44,5,21,3,19,36000,1,2026-07-07,Resigned
+FG-0226,Historical,2026-01-01,Production,Process Engineer,Calgary,Field,Rotational,Permanent,2018-09-01,88,155000,12,3,1,5,2,66,4,3,3,15,69750,1,2026-03-17,Resigned
+FG-0227,Historical,2026-03-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2022-12-01,39,159000,23,3,1,1,4,37,4,2,4,7,71550,1,2026-05-13,Resigned
+FG-0228,Historical,2024-08-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2016-07-01,97,155000,7,3,2,1,5,63,3,49,2,66,69750,0,,Active at follow-up
+FG-0229,Historical,2025-09-01,Maintenance,Reliability Engineer,Grande Prairie,Field,Night,Permanent,2012-11-01,154,142000,3,2,5,4,3,92,4,32,2,34,63900,1,2025-11-09,Resigned
+FG-0230,Historical,2024-02-01,HSE,Safety Advisor,Fort McMurray,Field,Day,Permanent,2011-02-01,156,161000,19,3,2,4,1,37,3,28,2,35,72450,0,,Active at follow-up
+FG-0231,Historical,2024-12-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2013-12-01,132,135000,21,4,3,3,5,73,4,27,1,4,60750,0,,Active at follow-up
+FG-0232,Historical,2026-06-01,HSE,Safety Advisor,Grande Prairie,Field,Night,Permanent,2020-04-01,74,105000,17,4,3,3,4,67,2,47,5,56,47250,0,,Active at follow-up
+FG-0233,Historical,2026-07-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2016-03-01,124,120000,13,3,1,1,4,40,3,57,0,17,54000,0,,Active at follow-up
+FG-0234,Historical,2024-12-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2013-07-01,137,161000,16,3,3,3,4,76,5,56,2,57,72450,1,2024-12-02,Resigned
+FG-0235,Historical,2025-05-01,Maintenance,Reliability Engineer,Grande Prairie,Field,Rotational,Permanent,2010-06-01,179,120000,16,4,3,4,5,62,5,14,2,50,54000,0,,Active at follow-up
+FG-0236,Historical,2024-11-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2021-03-01,44,117000,17,4,4,3,3,87,3,7,3,10,52650,1,2024-11-14,Resigned
+FG-0237,Historical,2025-05-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2015-02-01,123,89000,3,2,2,3,3,51,5,42,4,11,40050,0,,Active at follow-up
+FG-0238,Historical,2025-04-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2018-11-01,77,109000,19,5,5,1,3,79,5,43,1,17,49050,0,,Active at follow-up
+FG-0239,Historical,2024-12-01,Logistics,Logistics Coordinator,Fort McMurray,Office,Day,Permanent,2019-07-01,65,82000,21,4,3,1,1,79,5,21,2,22,36900,1,2025-01-22,Resigned
+FG-0240,Historical,2026-03-01,HSE,Environmental Specialist,Fort McMurray,Field,Rotational,Permanent,2015-12-01,123,103000,17,3,2,4,3,64,3,30,2,6,46350,0,,Active at follow-up
+FG-0241,Historical,2024-11-01,Production,Process Engineer,Grande Prairie,Field,Night,Permanent,2022-06-01,29,160000,28,5,5,3,5,85,2,50,1,25,72000,0,,Active at follow-up
+FG-0242,Historical,2025-06-01,Engineering,Mechanical Engineer,Fort McMurray,Office,Day,Permanent,2011-11-01,163,153000,14,3,3,5,3,54,3,2,3,46,68850,0,,Active at follow-up
+FG-0243,Historical,2024-10-01,Logistics,Logistics Coordinator,Grande Prairie,Office,Day,Permanent,2015-09-01,109,118000,25,5,3,5,5,46,4,39,1,3,53100,0,,Active at follow-up
+FG-0244,Historical,2026-04-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2018-11-01,89,123000,5,2,5,4,3,100,3,21,2,66,55350,0,,Active at follow-up
+FG-0245,Historical,2025-01-01,Drilling,Rig Technician,Grande Prairie,Field,Rotational,Permanent,2016-04-01,105,143000,27,4,3,1,1,65,5,26,4,64,64350,1,2025-01-27,Resigned
+FG-0246,Historical,2025-09-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2011-01-01,176,159000,7,3,3,1,4,59,3,53,4,10,71550,0,,Active at follow-up
+FG-0247,Historical,2025-01-01,Logistics,Logistics Coordinator,Grande Prairie,Office,Day,Permanent,2012-07-01,150,109000,26,5,1,2,4,53,2,48,3,2,49050,1,2025-02-12,Resigned
+FG-0248,Historical,2026-03-01,Finance,Accountant,Calgary,Office,Day,Permanent,2022-07-01,44,163000,0,2,3,3,1,58,3,30,1,22,73350,0,,Active at follow-up
+FG-0249,Historical,2024-01-01,Logistics,Supply Chain Analyst,Grande Prairie,Office,Day,Permanent,2017-08-01,77,74000,23,4,2,5,5,45,4,10,1,26,33300,1,2024-01-11,Resigned
+FG-0250,Historical,2024-01-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2016-05-01,92,73000,4,2,1,5,2,53,5,18,2,18,32850,0,,Active at follow-up
+FG-0251,Historical,2024-08-01,Finance,Accountant,Calgary,Office,Day,Permanent,2018-12-01,68,135000,5,3,5,2,1,79,4,26,2,39,60750,0,,Active at follow-up
+FG-0252,Historical,2025-03-01,Maintenance,Reliability Engineer,Grande Prairie,Field,Day,Permanent,2024-08-01,7,161000,0,3,4,2,2,73,5,45,3,0,72450,0,,Active at follow-up
+FG-0253,Historical,2024-07-01,Drilling,Rig Technician,Fort McMurray,Field,Day,Permanent,2023-08-01,11,99000,24,5,4,1,4,70,2,36,1,4,44550,0,,Active at follow-up
+FG-0254,Historical,2026-05-01,HSE,Environmental Specialist,Fort McMurray,Field,Day,Permanent,2019-11-01,78,76000,7,2,4,1,2,79,4,24,3,39,34200,0,,Active at follow-up
+FG-0255,Historical,2024-09-01,Production,Process Engineer,Fort McMurray,Field,Night,Permanent,2022-09-01,24,162000,25,4,2,1,2,42,2,16,5,11,72900,1,2024-09-07,Resigned
+FG-0256,Historical,2024-05-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2012-11-01,138,153000,5,2,3,2,3,76,3,39,3,54,68850,0,,Active at follow-up
+FG-0257,Historical,2025-11-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Day,Permanent,2017-09-01,98,134000,8,3,4,4,1,100,2,44,0,35,60300,0,,Active at follow-up
+FG-0258,Historical,2026-03-01,Drilling,Drilling Engineer,Grande Prairie,Field,Night,Permanent,2023-01-01,38,90000,4,3,2,5,2,36,3,52,1,8,40500,0,,Active at follow-up
+FG-0259,Historical,2024-07-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2014-03-01,124,145000,0,2,3,5,2,50,4,47,2,26,65250,0,,Active at follow-up
+FG-0260,Historical,2026-03-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2025-01-01,14,143000,27,4,4,4,4,90,2,42,1,14,64350,0,,Active at follow-up
+FG-0261,Historical,2025-05-01,HSE,Environmental Specialist,Grande Prairie,Field,Day,Permanent,2013-02-01,147,90000,17,3,2,2,3,62,2,0,3,39,40500,1,2025-07-17,Resigned
+FG-0262,Historical,2025-09-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2020-03-01,66,141000,30,5,4,2,4,70,3,7,1,34,63450,0,,Active at follow-up
+FG-0263,Historical,2024-05-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2012-02-01,147,122000,30,5,2,3,1,38,3,9,3,53,54900,1,2024-06-20,Resigned
+FG-0264,Historical,2025-08-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2014-01-01,139,137000,23,4,4,4,2,72,4,33,2,72,61650,1,2025-10-24,Resigned
+FG-0265,Historical,2026-04-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2016-02-01,122,156000,21,4,1,3,5,52,2,16,1,60,70200,1,2026-06-10,Resigned
+FG-0266,Historical,2024-08-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Rotational,Permanent,2020-07-01,49,76000,25,5,3,4,5,61,5,2,0,7,34200,0,,Active at follow-up
+FG-0267,Historical,2024-07-01,Corporate IT,IT Analyst,Fort McMurray,Office,Day,Permanent,2022-01-01,30,142000,19,2,1,2,3,38,3,45,1,12,63900,1,2024-08-21,Resigned
+FG-0268,Historical,2025-06-01,HSE,Environmental Specialist,Fort McMurray,Field,Day,Permanent,2022-11-01,31,110000,0,3,2,4,1,49,3,31,3,26,49500,0,,Active at follow-up
+FG-0269,Historical,2024-11-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2024-03-01,8,133000,19,4,3,2,5,65,3,55,2,3,59850,0,,Active at follow-up
+FG-0270,Historical,2024-04-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2023-10-01,6,163000,12,3,3,3,4,75,5,31,2,2,73350,0,,Active at follow-up
+FG-0271,Historical,2026-04-01,Production,Process Engineer,Fort McMurray,Field,Rotational,Permanent,2013-04-01,156,131000,27,4,3,4,4,64,5,49,1,48,58950,0,,Active at follow-up
+FG-0272,Historical,2025-05-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2019-03-01,74,146000,5,4,4,1,5,73,3,33,1,14,65700,0,,Active at follow-up
+FG-0273,Historical,2025-09-01,Production,Production Operator,Grande Prairie,Field,Rotational,Permanent,2016-12-01,105,113000,23,4,1,4,3,39,2,29,3,69,50850,0,,Active at follow-up
+FG-0274,Historical,2026-02-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2018-08-01,90,156000,17,3,2,3,3,77,4,24,3,53,70200,1,2026-02-22,Resigned
+FG-0275,Historical,2025-10-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2015-05-01,125,117000,25,5,2,3,5,48,5,29,3,22,52650,0,,Active at follow-up
+FG-0276,Historical,2024-01-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2023-01-01,12,113000,19,4,5,3,5,86,5,20,4,5,50850,0,,Active at follow-up
+FG-0277,Historical,2026-03-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2020-10-01,65,153000,25,5,2,2,1,72,3,55,3,41,68850,1,2026-04-22,Resigned
+FG-0278,Historical,2024-04-01,Human Resources,Recruitment Specialist,Fort McMurray,Office,Day,Permanent,2011-06-01,154,117000,9,3,5,1,4,74,3,53,2,70,52650,0,,Active at follow-up
+FG-0279,Historical,2025-12-01,Corporate IT,IT Analyst,Fort McMurray,Office,Day,Permanent,2017-09-01,99,89000,17,4,1,5,5,56,2,45,1,31,40050,1,2025-12-09,Resigned
+FG-0280,Historical,2026-06-01,Logistics,Logistics Coordinator,Fort McMurray,Office,Day,Permanent,2012-05-01,169,130000,29,5,1,5,4,54,2,17,2,51,58500,1,2026-06-23,Resigned
+FG-0281,Historical,2024-02-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2016-02-01,96,158000,4,3,4,4,3,62,3,15,2,10,71100,0,,Active at follow-up
+FG-0282,Historical,2025-12-01,Production,Production Operator,Fort McMurray,Field,Day,Permanent,2014-12-01,132,80000,4,2,5,5,2,93,3,44,6,5,36000,0,,Active at follow-up
+FG-0283,Historical,2025-04-01,HSE,Environmental Specialist,Calgary,Field,Night,Permanent,2018-07-01,81,105000,25,5,4,1,4,70,3,31,3,34,47250,0,,Active at follow-up
+FG-0284,Historical,2026-05-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2019-04-01,85,116000,27,5,1,3,3,40,5,58,3,40,52200,1,2026-07-22,Resigned
+FG-0285,Historical,2024-06-01,Production,Production Operator,Fort McMurray,Field,Day,Permanent,2020-02-01,52,110000,19,4,2,3,3,70,4,27,2,2,49500,0,,Active at follow-up
+FG-0286,Historical,2026-07-01,Drilling,Rig Technician,Grande Prairie,Field,Night,Permanent,2015-10-01,129,149000,7,3,1,5,2,42,2,16,2,38,67050,1,2026-08-04,Resigned
+FG-0287,Historical,2025-09-01,Drilling,Drilling Engineer,Grande Prairie,Field,Rotational,Permanent,2012-09-01,156,115000,0,2,1,5,5,50,2,4,3,19,51750,0,,Active at follow-up
+FG-0288,Historical,2026-01-01,Production,Production Operator,Fort McMurray,Field,Night,Permanent,2021-05-01,56,157000,3,1,2,3,3,64,5,28,0,9,70650,0,,Active at follow-up
+FG-0289,Historical,2024-03-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2015-02-01,109,114000,6,2,4,2,5,81,5,59,1,63,51300,0,,Active at follow-up
+FG-0290,Historical,2024-10-01,HSE,Safety Advisor,Grande Prairie,Field,Day,Permanent,2014-11-01,119,113000,11,2,3,5,1,75,4,14,2,43,50850,0,,Active at follow-up
+FG-0291,Historical,2025-08-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2015-04-01,124,105000,14,4,4,3,3,77,3,34,2,30,47250,0,,Active at follow-up
+FG-0292,Historical,2025-01-01,Engineering,Project Engineer,Grande Prairie,Office,Day,Permanent,2014-11-01,122,128000,5,3,5,4,5,74,2,43,0,1,57600,0,,Active at follow-up
+FG-0293,Historical,2024-06-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Rotational,Permanent,2018-06-01,72,111000,11,3,3,2,4,90,3,19,1,52,49950,0,,Active at follow-up
+FG-0294,Historical,2026-06-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2012-07-01,167,111000,27,3,4,1,4,85,4,48,5,33,49950,1,2026-07-07,Resigned
+FG-0295,Historical,2024-07-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2023-01-01,18,81000,2,1,4,4,1,83,5,6,2,6,36450,0,,Active at follow-up
+FG-0296,Historical,2024-04-01,Production,Production Operator,Calgary,Field,Rotational,Permanent,2020-11-01,41,100000,11,3,1,2,3,57,3,50,2,38,45000,0,,Active at follow-up
+FG-0297,Historical,2025-06-01,HSE,Environmental Specialist,Calgary,Field,Night,Permanent,2022-01-01,41,90000,21,3,2,1,4,75,2,17,5,33,40500,0,,Active at follow-up
+FG-0298,Historical,2024-04-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2018-08-01,68,112000,1,2,3,4,1,48,4,16,1,41,50400,0,,Active at follow-up
+FG-0299,Historical,2024-10-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2011-06-01,160,94000,13,3,1,4,5,54,2,32,3,20,42300,0,,Active at follow-up
+FG-0300,Historical,2024-11-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2012-02-01,153,149000,11,3,2,1,5,58,3,7,0,18,67050,0,,Active at follow-up
+FG-0301,Historical,2024-07-01,Drilling,Drilling Engineer,Calgary,Field,Rotational,Permanent,2018-12-01,67,137000,5,3,3,5,1,66,5,26,3,8,61650,0,,Active at follow-up
+FG-0302,Historical,2024-04-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2012-12-01,136,133000,3,2,5,2,1,98,5,4,4,34,59850,0,,Active at follow-up
+FG-0303,Historical,2025-04-01,Drilling,Drilling Engineer,Grande Prairie,Field,Night,Permanent,2012-09-01,151,146000,28,4,4,3,1,89,4,13,2,0,65700,1,2025-04-04,Resigned
+FG-0304,Historical,2024-08-01,Production,Production Operator,Fort McMurray,Field,Day,Permanent,2017-03-01,89,128000,20,3,2,5,2,62,3,16,1,46,57600,1,2024-09-18,Resigned
+FG-0305,Historical,2025-07-01,Maintenance,Maintenance Technician,Grande Prairie,Field,Rotational,Permanent,2010-11-01,176,94000,22,5,4,2,3,92,3,47,3,1,42300,0,,Active at follow-up
+FG-0306,Historical,2025-04-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2019-01-01,75,132000,28,4,3,2,1,67,4,14,4,42,59400,1,2025-04-22,Resigned
+FG-0307,Historical,2025-06-01,Maintenance,Maintenance Technician,Grande Prairie,Field,Day,Permanent,2011-06-01,168,115000,23,4,3,5,2,73,3,9,1,64,51750,1,2025-06-04,Resigned
+FG-0308,Historical,2024-02-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2016-12-01,86,124000,21,3,2,4,1,49,3,44,2,28,55800,1,2024-04-09,Resigned
+FG-0309,Historical,2024-11-01,Finance,Accountant,Calgary,Office,Day,Permanent,2023-06-01,17,127000,9,3,5,4,2,90,3,13,1,8,57150,0,,Active at follow-up
+FG-0310,Historical,2024-09-01,HSE,Environmental Specialist,Grande Prairie,Field,Day,Permanent,2019-08-01,61,151000,13,3,2,4,3,54,3,48,2,35,67950,0,,Active at follow-up
+FG-0311,Historical,2025-11-01,Production,Process Engineer,Fort McMurray,Field,Night,Permanent,2012-08-01,159,144000,18,3,5,4,5,75,3,22,2,5,64800,0,,Active at follow-up
+FG-0312,Historical,2026-06-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2012-03-01,171,74000,19,3,1,5,1,55,5,9,5,60,33300,1,2026-06-24,Resigned
+FG-0313,Historical,2025-10-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2013-12-01,142,150000,1,2,5,2,3,79,4,1,3,53,67500,0,,Active at follow-up
+FG-0314,Historical,2025-06-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2019-02-01,76,149000,25,3,5,4,3,100,4,24,2,46,67050,0,,Active at follow-up
+FG-0315,Historical,2025-09-01,Production,Process Engineer,Fort McMurray,Field,Night,Permanent,2017-09-01,96,151000,5,2,2,2,1,58,3,49,4,61,67950,0,,Active at follow-up
+FG-0316,Historical,2026-07-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Night,Permanent,2021-09-01,58,74000,8,2,1,2,2,30,5,52,2,14,33300,1,2026-09-27,Resigned
+FG-0317,Historical,2024-11-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2014-08-01,123,128000,30,5,4,1,3,64,3,18,4,50,57600,0,,Active at follow-up
+FG-0318,Historical,2026-02-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Rotational,Permanent,2020-01-01,73,94000,0,3,2,1,4,51,4,48,1,37,42300,0,,Active at follow-up
+FG-0319,Historical,2025-06-01,HSE,Environmental Specialist,Fort McMurray,Field,Day,Permanent,2024-06-01,12,147000,9,3,4,5,3,91,5,11,2,0,66150,0,,Active at follow-up
+FG-0320,Historical,2024-09-01,Human Resources,Recruitment Specialist,Grande Prairie,Office,Day,Permanent,2019-01-01,68,91000,24,3,5,1,3,79,2,14,4,0,40950,1,2024-09-11,Resigned
+FG-0321,Historical,2024-10-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2016-04-01,102,90000,25,4,4,1,1,70,5,48,2,60,40500,0,,Active at follow-up
+FG-0322,Historical,2024-07-01,Production,Production Operator,Fort McMurray,Field,Day,Permanent,2012-02-01,149,93000,9,1,2,3,4,55,3,43,0,14,41850,0,,Active at follow-up
+FG-0323,Historical,2024-11-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2009-12-01,179,89000,23,3,2,1,5,68,5,5,3,38,40050,1,2025-01-05,Resigned
+FG-0324,Historical,2025-12-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2023-05-01,31,74000,17,4,3,2,3,71,2,48,4,12,33300,0,,Active at follow-up
+FG-0325,Historical,2025-10-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Night,Permanent,2024-03-01,19,113000,7,2,1,1,4,60,2,3,2,15,50850,1,2025-10-14,Resigned
+FG-0326,Historical,2025-10-01,Maintenance,Reliability Engineer,Grande Prairie,Field,Rotational,Permanent,2020-07-01,63,124000,25,4,5,1,4,83,3,2,0,36,55800,1,2025-10-21,Resigned
+FG-0327,Historical,2025-07-01,Drilling,Rig Technician,Fort McMurray,Field,Night,Permanent,2015-03-01,124,92000,1,2,3,4,2,83,3,60,1,51,41400,0,,Active at follow-up
+FG-0328,Historical,2026-02-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2015-08-01,126,84000,16,3,4,2,4,92,3,43,1,60,37800,0,,Active at follow-up
+FG-0329,Historical,2026-02-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2011-10-01,172,143000,18,3,3,4,2,81,3,41,1,31,64350,0,,Active at follow-up
+FG-0330,Historical,2024-05-01,Drilling,Drilling Engineer,Fort McMurray,Field,Rotational,Permanent,2021-05-01,36,143000,14,3,4,2,4,100,4,58,2,32,64350,1,2024-05-09,Resigned
+FG-0331,Historical,2025-11-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Night,Permanent,2017-10-01,97,102000,3,2,4,2,4,89,5,45,3,50,45900,0,,Active at follow-up
+FG-0332,Historical,2024-04-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2022-05-01,23,116000,13,1,5,3,4,66,4,54,2,23,52200,0,,Active at follow-up
+FG-0333,Historical,2024-11-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2011-05-01,162,112000,23,3,2,4,1,53,2,24,2,58,50400,1,2025-01-17,Resigned
+FG-0334,Historical,2025-05-01,Finance,Accountant,Calgary,Office,Day,Permanent,2018-07-01,82,139000,7,2,3,2,4,73,3,23,1,63,62550,0,,Active at follow-up
+FG-0335,Historical,2024-04-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2012-09-01,139,115000,12,3,5,2,3,99,4,38,2,15,51750,0,,Active at follow-up
+FG-0336,Historical,2024-11-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2013-01-01,142,136000,19,2,2,1,3,65,3,5,1,65,61200,0,,Active at follow-up
+FG-0337,Historical,2025-05-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2022-02-01,39,146000,15,4,2,1,5,62,2,12,2,7,65700,1,2025-05-19,Resigned
+FG-0338,Historical,2026-07-01,Finance,Accountant,Calgary,Office,Day,Permanent,2018-12-01,91,128000,20,4,1,3,5,24,3,7,3,43,57600,1,2026-09-25,Resigned
+FG-0339,Historical,2026-02-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Rotational,Permanent,2021-02-01,60,163000,9,3,2,2,1,50,5,23,4,20,73350,1,2026-02-15,Resigned
+FG-0340,Historical,2024-07-01,Production,Production Operator,Fort McMurray,Field,Day,Permanent,2021-12-01,31,88000,1,2,5,1,1,84,3,25,3,9,39600,0,,Active at follow-up
+FG-0341,Historical,2025-07-01,Drilling,Drilling Engineer,Calgary,Field,Night,Permanent,2011-06-01,169,101000,18,4,5,5,5,95,4,32,1,15,45450,0,,Active at follow-up
+FG-0342,Historical,2024-04-01,Drilling,Drilling Engineer,Fort McMurray,Field,Day,Permanent,2010-07-01,165,103000,28,4,3,1,2,68,4,2,1,64,46350,1,2024-06-12,Resigned
+FG-0343,Historical,2024-05-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2022-01-01,28,111000,4,2,4,3,3,90,4,46,3,2,49950,0,,Active at follow-up
+FG-0344,Historical,2026-01-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2018-08-01,89,95000,5,2,3,4,3,74,4,20,6,59,42750,0,,Active at follow-up
+FG-0345,Historical,2024-08-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2020-08-01,48,120000,8,2,2,3,5,83,5,28,0,6,54000,0,,Active at follow-up
+FG-0346,Historical,2025-10-01,Production,Process Engineer,Grande Prairie,Field,Night,Permanent,2018-06-01,88,98000,8,3,1,2,2,50,2,20,1,6,44100,1,2025-11-09,Resigned
+FG-0347,Historical,2024-08-01,Maintenance,Reliability Engineer,Grande Prairie,Field,Night,Permanent,2012-05-01,147,76000,11,3,3,1,3,68,3,18,3,11,34200,1,2024-10-07,Resigned
+FG-0348,Historical,2025-09-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2018-03-01,90,140000,12,2,4,4,1,43,4,12,0,1,63000,0,,Active at follow-up
+FG-0349,Historical,2024-03-01,Production,Process Engineer,Grande Prairie,Field,Rotational,Permanent,2018-11-01,64,136000,23,4,4,4,3,77,4,41,3,40,61200,0,,Active at follow-up
+FG-0350,Historical,2025-04-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2015-05-01,119,147000,18,4,2,2,1,47,5,26,5,34,66150,1,2025-04-30,Resigned
+FG-0351,Historical,2024-04-01,HSE,Safety Advisor,Fort McMurray,Field,Day,Permanent,2009-11-01,173,104000,12,4,4,4,2,79,5,19,0,55,46800,0,,Active at follow-up
+FG-0352,Historical,2025-08-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2020-11-01,57,96000,17,4,5,1,1,83,2,36,2,1,43200,0,,Active at follow-up
+FG-0353,Historical,2026-03-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2014-11-01,136,113000,12,3,2,5,3,39,3,36,1,5,50850,0,,Active at follow-up
+FG-0354,Historical,2024-08-01,HSE,Environmental Specialist,Grande Prairie,Field,Day,Permanent,2015-08-01,108,163000,26,5,3,2,2,64,4,51,3,58,73350,0,,Active at follow-up
+FG-0355,Historical,2024-07-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2018-10-01,69,74000,23,3,3,1,3,95,4,17,1,59,33300,0,,Active at follow-up
+FG-0356,Historical,2026-07-01,HSE,Environmental Specialist,Grande Prairie,Field,Day,Permanent,2022-12-01,43,81000,5,2,2,4,3,67,2,13,1,31,36450,1,2026-07-03,Resigned
+FG-0357,Historical,2025-08-01,Drilling,Drilling Engineer,Grande Prairie,Field,Rotational,Permanent,2011-05-01,171,89000,11,2,5,2,3,90,4,14,2,51,40050,0,,Active at follow-up
+FG-0358,Historical,2024-06-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2011-07-01,155,127000,30,5,4,3,3,77,2,56,0,12,57150,0,,Active at follow-up
+FG-0359,Historical,2025-10-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2018-12-01,82,119000,5,3,3,2,5,87,5,10,3,33,53550,0,,Active at follow-up
+FG-0360,Historical,2024-02-01,Engineering,Project Engineer,Grande Prairie,Office,Day,Permanent,2019-04-01,58,86000,19,3,4,1,1,56,5,35,4,37,38700,1,2024-02-04,Resigned
+FG-0361,Historical,2024-07-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2017-09-01,82,111000,2,3,4,3,2,71,5,51,2,67,49950,0,,Active at follow-up
+FG-0362,Historical,2025-01-01,Production,Process Engineer,Fort McMurray,Field,Night,Permanent,2019-01-01,72,117000,11,3,5,2,4,81,5,44,3,18,52650,0,,Active at follow-up
+FG-0363,Historical,2024-05-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2014-08-01,117,107000,24,4,2,5,3,57,3,25,1,16,48150,0,,Active at follow-up
+FG-0364,Historical,2024-06-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2013-08-01,130,94000,28,4,4,3,2,74,4,33,1,19,42300,0,,Active at follow-up
+FG-0365,Historical,2025-02-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2021-07-01,43,75000,18,4,1,3,2,46,4,47,2,26,33750,1,2025-04-29,Resigned
+FG-0366,Historical,2025-04-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2017-03-01,97,73000,20,4,2,3,2,60,2,19,1,55,32850,1,2025-05-03,Resigned
+FG-0367,Historical,2025-04-01,Production,Process Engineer,Grande Prairie,Field,Night,Permanent,2016-10-01,102,129000,18,3,4,4,1,69,2,0,3,52,58050,0,,Active at follow-up
+FG-0368,Historical,2024-10-01,Logistics,Logistics Coordinator,Fort McMurray,Office,Day,Permanent,2010-04-01,174,110000,3,3,1,2,5,70,4,39,2,13,49500,0,,Active at follow-up
+FG-0369,Historical,2025-08-01,Production,Production Operator,Fort McMurray,Field,Night,Permanent,2017-08-01,96,91000,29,4,4,3,2,62,5,38,1,55,40950,1,2025-08-05,Resigned
+FG-0370,Historical,2025-07-01,Drilling,Drilling Engineer,Calgary,Field,Rotational,Permanent,2020-12-01,55,116000,24,4,4,5,5,71,2,52,1,54,52200,1,2025-08-03,Resigned
+FG-0371,Historical,2025-08-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2011-01-01,175,155000,9,2,5,1,3,100,2,40,3,23,69750,0,,Active at follow-up
+FG-0372,Historical,2024-08-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2022-04-01,28,73000,1,2,1,1,2,34,2,6,2,24,32850,1,2024-10-28,Resigned
+FG-0373,Historical,2025-04-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Rotational,Permanent,2021-09-01,43,91000,4,2,2,1,2,47,3,58,2,33,40950,0,,Active at follow-up
+FG-0374,Historical,2025-06-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2012-12-01,150,82000,10,3,4,4,1,81,2,44,1,60,36900,0,,Active at follow-up
+FG-0375,Historical,2024-09-01,Finance,Accountant,Calgary,Office,Day,Permanent,2017-10-01,83,133000,12,3,1,2,4,30,2,17,2,67,59850,0,,Active at follow-up
+FG-0376,Historical,2026-07-01,Engineering,Project Engineer,Grande Prairie,Office,Day,Permanent,2012-09-01,166,125000,2,4,4,3,3,93,3,24,1,53,56250,0,,Active at follow-up
+FG-0377,Historical,2024-09-01,Drilling,Drilling Engineer,Grande Prairie,Field,Rotational,Permanent,2022-05-01,28,84000,5,3,1,5,2,33,2,56,0,2,37800,0,,Active at follow-up
+FG-0378,Historical,2025-07-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2012-01-01,162,89000,8,3,2,3,1,60,3,48,0,11,40050,0,,Active at follow-up
+FG-0379,Historical,2024-09-01,Production,Process Engineer,Fort McMurray,Field,Day,Permanent,2020-06-01,51,152000,16,4,3,1,1,57,2,21,1,7,68400,0,,Active at follow-up
+FG-0380,Historical,2026-02-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2015-12-01,122,76000,2,4,3,1,5,68,4,43,1,70,34200,0,,Active at follow-up
+FG-0381,Historical,2024-05-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2009-06-01,179,118000,8,2,3,2,1,57,4,37,3,54,53100,0,,Active at follow-up
+FG-0382,Historical,2025-09-01,HSE,Safety Advisor,Fort McMurray,Field,Day,Permanent,2020-02-01,67,146000,6,3,2,2,1,83,4,58,2,62,65700,0,,Active at follow-up
+FG-0383,Historical,2026-07-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Day,Permanent,2011-07-01,180,111000,19,5,5,4,4,93,3,6,4,51,49950,0,,Active at follow-up
+FG-0384,Historical,2025-02-01,HSE,Environmental Specialist,Grande Prairie,Field,Day,Permanent,2022-03-01,35,105000,18,2,5,3,4,79,5,36,1,19,47250,0,,Active at follow-up
+FG-0385,Historical,2025-10-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2022-09-01,37,138000,11,2,4,4,3,94,4,14,2,4,62100,0,,Active at follow-up
+FG-0386,Historical,2026-01-01,Finance,Accountant,Calgary,Office,Day,Permanent,2012-07-01,162,146000,17,4,5,2,4,64,5,32,1,42,65700,0,,Active at follow-up
+FG-0387,Historical,2025-04-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2018-10-01,78,150000,29,5,2,3,3,43,3,28,2,49,67500,1,2025-06-22,Resigned
+FG-0388,Historical,2025-01-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2024-04-01,9,79000,21,3,2,5,1,33,4,10,0,9,35550,0,,Active at follow-up
+FG-0389,Historical,2025-10-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2019-01-01,81,158000,1,2,1,1,2,46,2,2,1,68,71100,1,2025-11-23,Resigned
+FG-0390,Historical,2024-06-01,Drilling,Drilling Engineer,Fort McMurray,Field,Day,Permanent,2015-10-01,104,101000,29,5,3,4,5,71,4,1,1,66,45450,1,2024-08-10,Resigned
+FG-0391,Historical,2026-04-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2012-02-01,170,151000,29,5,5,4,2,94,2,8,4,33,67950,1,2026-06-11,Resigned
+FG-0392,Historical,2024-04-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2015-09-01,103,117000,27,4,2,2,5,58,2,31,2,44,52650,0,,Active at follow-up
+FG-0393,Historical,2024-04-01,Finance,Accountant,Calgary,Office,Day,Permanent,2011-12-01,148,130000,5,3,4,5,4,56,2,45,6,53,58500,0,,Active at follow-up
+FG-0394,Historical,2024-07-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2018-05-01,74,78000,26,5,4,1,4,81,2,33,2,21,35100,0,,Active at follow-up
+FG-0395,Historical,2024-10-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2024-03-01,7,86000,13,4,3,1,2,77,3,52,2,4,38700,0,,Active at follow-up
+FG-0396,Historical,2025-09-01,Maintenance,Maintenance Technician,Grande Prairie,Field,Rotational,Permanent,2022-08-01,37,104000,7,4,2,2,4,58,5,18,0,17,46800,0,,Active at follow-up
+FG-0397,Historical,2024-11-01,Human Resources,Recruitment Specialist,Fort McMurray,Office,Day,Permanent,2017-03-01,92,96000,1,3,2,2,3,52,4,34,0,6,43200,0,,Active at follow-up
+FG-0398,Historical,2025-05-01,Logistics,Logistics Coordinator,Grande Prairie,Office,Day,Permanent,2020-09-01,56,75000,6,3,5,3,3,91,3,20,1,31,33750,0,,Active at follow-up
+FG-0399,Historical,2024-07-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2016-08-01,95,160000,19,4,1,3,1,58,3,11,0,30,72000,1,2024-09-15,Resigned
+FG-0400,Historical,2026-06-01,Finance,Financial Analyst,Fort McMurray,Office,Day,Permanent,2023-01-01,41,84000,4,3,1,2,4,49,4,21,0,28,37800,1,2026-08-22,Resigned
+FG-0401,Historical,2024-11-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2020-11-01,48,151000,30,5,4,4,1,80,4,31,1,42,67950,0,,Active at follow-up
+FG-0402,Historical,2026-06-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Night,Permanent,2014-08-01,142,92000,21,3,4,5,2,98,2,33,4,1,41400,0,,Active at follow-up
+FG-0403,Historical,2024-04-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2023-06-01,10,161000,29,5,2,3,3,55,4,13,2,0,72450,1,2024-06-27,Resigned
+FG-0404,Historical,2025-08-01,Drilling,Rig Technician,Calgary,Field,Day,Permanent,2017-07-01,97,145000,16,4,3,1,2,71,4,31,4,57,65250,1,2025-08-29,Resigned
+FG-0405,Historical,2025-11-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2017-05-01,102,137000,29,5,3,5,2,76,3,1,1,51,61650,1,2025-12-15,Resigned
+FG-0406,Historical,2025-10-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2016-01-01,117,91000,16,3,3,1,2,79,2,52,1,38,40950,0,,Active at follow-up
+FG-0407,Historical,2024-06-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2022-11-01,19,89000,18,4,4,3,3,89,5,38,1,14,40050,0,,Active at follow-up
+FG-0408,Historical,2024-06-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2023-09-01,9,91000,9,2,5,4,5,91,3,8,1,2,40950,0,,Active at follow-up
+FG-0409,Historical,2024-05-01,HSE,Safety Advisor,Fort McMurray,Field,Day,Permanent,2012-02-01,147,100000,7,3,2,3,4,82,4,4,1,3,45000,0,,Active at follow-up
+FG-0410,Historical,2025-07-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2013-08-01,143,133000,0,2,3,3,4,79,2,2,2,53,59850,0,,Active at follow-up
+FG-0411,Historical,2025-09-01,Corporate IT,Systems Engineer,Grande Prairie,Office,Day,Permanent,2018-06-01,87,152000,16,4,5,1,2,100,3,55,2,67,68400,0,,Active at follow-up
+FG-0412,Historical,2025-02-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2018-02-01,84,133000,27,4,5,5,2,78,5,53,1,58,59850,1,2025-04-07,Resigned
+FG-0413,Historical,2024-06-01,Maintenance,Maintenance Technician,Grande Prairie,Field,Rotational,Permanent,2021-10-01,32,121000,27,3,5,3,1,100,4,29,3,25,54450,0,,Active at follow-up
+FG-0414,Historical,2024-10-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2013-05-01,137,164000,10,4,5,3,1,89,2,9,5,67,73800,0,,Active at follow-up
+FG-0415,Historical,2024-02-01,HSE,Environmental Specialist,Grande Prairie,Field,Rotational,Permanent,2014-01-01,121,150000,23,4,5,5,1,78,2,2,2,34,67500,1,2024-03-26,Resigned
+FG-0416,Historical,2025-06-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2016-02-01,112,105000,25,3,5,1,4,81,3,9,2,39,47250,0,,Active at follow-up
+FG-0417,Historical,2025-07-01,Maintenance,Reliability Engineer,Grande Prairie,Field,Night,Permanent,2021-03-01,52,73000,17,3,3,3,4,78,2,22,3,16,32850,0,,Active at follow-up
+FG-0418,Historical,2025-01-01,HSE,Environmental Specialist,Fort McMurray,Field,Rotational,Permanent,2016-12-01,97,151000,18,4,5,5,1,85,2,15,0,55,67950,0,,Active at follow-up
+FG-0419,Historical,2025-02-01,Human Resources,Recruitment Specialist,Grande Prairie,Office,Day,Permanent,2021-11-01,39,162000,30,4,4,3,1,87,2,14,2,9,72900,0,,Active at follow-up
+FG-0420,Historical,2026-07-01,Engineering,Project Engineer,Fort McMurray,Office,Day,Permanent,2016-09-01,118,162000,27,5,4,3,2,76,2,50,2,69,72900,0,,Active at follow-up
+FG-0421,Historical,2024-02-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2012-01-01,145,148000,28,5,5,5,3,100,2,39,1,13,66600,0,,Active at follow-up
+FG-0422,Historical,2024-03-01,Engineering,Mechanical Engineer,Grande Prairie,Office,Day,Permanent,2020-04-01,47,74000,5,3,1,2,4,36,2,13,1,35,33300,0,,Active at follow-up
+FG-0423,Historical,2026-05-01,Finance,Accountant,Calgary,Office,Day,Permanent,2013-07-01,154,120000,0,3,2,4,3,51,4,49,1,50,54000,0,,Active at follow-up
+FG-0424,Historical,2026-07-01,Engineering,Project Engineer,Fort McMurray,Office,Day,Permanent,2012-06-01,169,148000,3,1,2,5,5,73,2,54,2,26,66600,0,,Active at follow-up
+FG-0425,Historical,2024-09-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2013-12-01,129,118000,13,3,3,5,4,59,5,44,1,69,53100,0,,Active at follow-up
+FG-0426,Historical,2025-04-01,Production,Production Operator,Fort McMurray,Field,Day,Permanent,2014-05-01,131,151000,30,5,3,2,1,66,3,13,1,71,67950,1,2025-05-09,Resigned
+FG-0427,Historical,2025-03-01,Production,Process Engineer,Grande Prairie,Field,Day,Permanent,2023-05-01,22,121000,28,2,1,1,3,40,4,29,3,17,54450,0,,Active at follow-up
+FG-0428,Historical,2024-10-01,HSE,Environmental Specialist,Grande Prairie,Field,Night,Permanent,2011-06-01,160,142000,5,2,4,3,3,82,4,1,1,1,63900,0,,Active at follow-up
+FG-0429,Historical,2024-12-01,Engineering,Project Engineer,Grande Prairie,Office,Day,Permanent,2023-10-01,14,157000,3,2,2,1,3,59,4,0,0,13,70650,0,,Active at follow-up
+FG-0430,Historical,2024-11-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Day,Permanent,2021-01-01,46,160000,20,3,1,1,1,39,3,55,2,15,72000,1,2024-11-08,Resigned
+FG-0431,Historical,2026-03-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Rotational,Permanent,2017-03-01,108,82000,12,4,4,5,4,78,5,17,1,66,36900,0,,Active at follow-up
+FG-0432,Historical,2025-03-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2018-09-01,78,79000,15,4,5,4,3,88,4,12,3,34,35550,0,,Active at follow-up
+FG-0433,Historical,2025-01-01,Finance,Accountant,Calgary,Office,Day,Permanent,2012-03-01,154,151000,12,3,1,3,5,59,3,39,3,4,67950,0,,Active at follow-up
+FG-0434,Historical,2024-02-01,Human Resources,HR Advisor,Grande Prairie,Office,Day,Permanent,2017-12-01,74,75000,27,4,4,4,2,78,5,28,5,60,33750,0,,Active at follow-up
+FG-0435,Historical,2024-07-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2020-07-01,48,94000,13,2,2,2,3,69,4,16,3,42,42300,0,,Active at follow-up
+FG-0436,Historical,2025-11-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2011-10-01,169,138000,5,3,2,3,1,77,4,49,2,49,62100,0,,Active at follow-up
+FG-0437,Historical,2026-04-01,Engineering,Mechanical Engineer,Fort McMurray,Office,Day,Permanent,2013-01-01,159,143000,30,4,3,2,1,70,4,17,3,37,64350,1,2026-04-12,Resigned
+FG-0438,Historical,2025-02-01,Corporate IT,IT Analyst,Fort McMurray,Office,Day,Permanent,2018-07-01,79,117000,9,3,2,5,1,52,2,46,4,6,52650,0,,Active at follow-up
+FG-0439,Historical,2024-04-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2022-12-01,16,116000,27,4,2,1,4,26,3,1,3,14,52200,1,2024-06-23,Resigned
+FG-0440,Historical,2024-07-01,Drilling,Rig Technician,Fort McMurray,Field,Night,Permanent,2012-09-01,142,108000,29,4,3,4,5,58,4,8,2,46,48600,1,2024-09-29,Resigned
+FG-0441,Historical,2024-01-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2022-02-01,23,145000,28,2,2,4,2,63,3,41,2,7,65250,0,,Active at follow-up
+FG-0442,Historical,2024-03-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2010-12-01,159,115000,6,3,3,1,2,71,4,60,1,14,51750,0,,Active at follow-up
+FG-0443,Historical,2025-04-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Day,Permanent,2022-11-01,29,161000,14,2,3,2,1,83,3,0,1,5,72450,0,,Active at follow-up
+FG-0444,Historical,2025-07-01,Finance,Accountant,Calgary,Office,Day,Permanent,2015-09-01,118,78000,13,2,1,1,4,66,2,32,4,48,35100,0,,Active at follow-up
+FG-0445,Historical,2025-12-01,Production,Process Engineer,Grande Prairie,Field,Night,Permanent,2024-01-01,23,133000,6,1,5,5,2,85,4,50,2,5,59850,0,,Active at follow-up
+FG-0446,Historical,2025-04-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2021-11-01,41,133000,24,3,2,2,1,53,3,56,1,18,59850,0,,Active at follow-up
+FG-0447,Historical,2025-12-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2021-01-01,59,137000,22,4,3,3,5,82,5,26,1,7,61650,0,,Active at follow-up
+FG-0448,Historical,2024-05-01,HSE,Safety Advisor,Grande Prairie,Field,Night,Permanent,2023-09-01,8,107000,25,3,1,4,1,35,2,19,5,7,48150,1,2024-07-02,Resigned
+FG-0449,Historical,2026-05-01,Maintenance,Reliability Engineer,Calgary,Field,Day,Permanent,2019-05-01,84,77000,21,5,3,4,5,66,4,26,5,43,34650,0,,Active at follow-up
+FG-0450,Historical,2024-11-01,Finance,Accountant,Calgary,Office,Day,Permanent,2013-03-01,140,74000,21,2,5,3,2,93,3,27,4,6,33300,0,,Active at follow-up
+FG-0451,Historical,2025-06-01,Drilling,Rig Technician,Calgary,Field,Day,Permanent,2024-01-01,17,117000,7,1,2,2,3,30,4,47,1,2,52650,0,,Active at follow-up
+FG-0452,Historical,2026-01-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2015-11-01,122,117000,17,4,3,2,3,67,3,25,0,66,52650,0,,Active at follow-up
+FG-0453,Historical,2024-11-01,HSE,Safety Advisor,Grande Prairie,Field,Rotational,Permanent,2018-03-01,80,95000,10,1,5,2,3,90,5,48,0,20,42750,0,,Active at follow-up
+FG-0454,Historical,2025-11-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2018-02-01,93,134000,10,3,5,2,5,100,3,24,0,55,60300,0,,Active at follow-up
+FG-0455,Historical,2026-03-01,Production,Production Operator,Fort McMurray,Field,Night,Permanent,2018-04-01,95,111000,16,4,1,2,4,32,2,53,2,13,49950,0,,Active at follow-up
+FG-0456,Historical,2025-07-01,HSE,Safety Advisor,Fort McMurray,Field,Day,Permanent,2022-07-01,36,116000,8,3,3,5,2,60,2,23,0,18,52200,0,,Active at follow-up
+FG-0457,Historical,2025-05-01,Engineering,Mechanical Engineer,Fort McMurray,Office,Day,Permanent,2018-02-01,87,101000,1,1,2,3,4,85,5,57,5,66,45450,1,2025-06-28,Resigned
+FG-0458,Historical,2024-08-01,Finance,Accountant,Calgary,Office,Day,Permanent,2017-06-01,86,148000,12,3,1,4,3,52,5,24,4,37,66600,1,2024-10-30,Resigned
+FG-0459,Historical,2024-01-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2023-03-01,10,122000,4,2,1,4,2,36,3,41,2,6,54900,0,,Active at follow-up
+FG-0460,Historical,2024-07-01,Production,Process Engineer,Grande Prairie,Field,Day,Permanent,2010-05-01,170,105000,9,3,2,3,4,72,3,18,4,48,47250,1,2024-09-21,Resigned
+FG-0461,Historical,2025-10-01,Finance,Financial Analyst,Fort McMurray,Office,Day,Permanent,2020-01-01,69,159000,4,4,2,2,1,56,2,53,2,66,71550,1,2025-11-14,Resigned
+FG-0462,Historical,2025-05-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Day,Permanent,2012-01-01,160,132000,29,5,4,1,2,78,3,56,2,17,59400,0,,Active at follow-up
+FG-0463,Historical,2026-07-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2015-12-01,127,113000,29,4,1,2,5,13,5,4,2,18,50850,0,,Active at follow-up
+FG-0464,Historical,2025-09-01,Human Resources,Recruitment Specialist,Grande Prairie,Office,Day,Permanent,2024-04-01,17,116000,19,2,4,4,2,67,5,0,3,13,52200,0,,Active at follow-up
+FG-0465,Historical,2024-03-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2010-02-01,169,121000,10,3,1,1,5,18,2,57,0,47,54450,1,2024-04-27,Resigned
+FG-0466,Historical,2026-06-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2025-06-01,12,103000,7,4,4,1,2,79,4,34,5,7,46350,0,,Active at follow-up
+FG-0467,Historical,2024-01-01,HSE,Environmental Specialist,Fort McMurray,Field,Day,Permanent,2019-03-01,58,152000,14,5,3,3,1,59,2,38,3,29,68400,0,,Active at follow-up
+FG-0468,Historical,2025-03-01,Logistics,Logistics Coordinator,Fort McMurray,Office,Day,Permanent,2018-03-01,84,120000,20,3,2,1,5,51,5,14,1,15,54000,0,,Active at follow-up
+FG-0469,Historical,2024-04-01,Drilling,Rig Technician,Grande Prairie,Field,Night,Permanent,2013-09-01,127,91000,1,2,3,3,2,76,5,26,2,51,40950,1,2024-04-29,Resigned
+FG-0470,Historical,2025-11-01,Production,Production Operator,Grande Prairie,Field,Day,Permanent,2019-05-01,78,145000,19,4,4,3,5,62,5,51,1,8,65250,0,,Active at follow-up
+FG-0471,Historical,2025-06-01,Finance,Accountant,Calgary,Office,Day,Permanent,2011-09-01,165,129000,16,2,5,4,1,94,2,39,0,41,58050,0,,Active at follow-up
+FG-0472,Historical,2025-08-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2015-03-01,125,151000,13,3,5,2,4,80,5,55,5,64,67950,0,,Active at follow-up
+FG-0473,Historical,2024-07-01,Drilling,Rig Technician,Fort McMurray,Field,Rotational,Permanent,2020-08-01,47,160000,3,3,5,2,3,96,2,31,2,42,72000,0,,Active at follow-up
+FG-0474,Historical,2025-05-01,Finance,Accountant,Calgary,Office,Day,Permanent,2018-01-01,88,101000,24,4,1,5,3,54,2,27,5,63,45450,1,2025-05-21,Resigned
+FG-0475,Historical,2024-10-01,HSE,Safety Advisor,Fort McMurray,Field,Day,Permanent,2019-11-01,59,95000,0,2,4,5,2,82,3,12,3,4,42750,0,,Active at follow-up
+FG-0476,Historical,2025-11-01,HSE,Environmental Specialist,Grande Prairie,Field,Night,Permanent,2014-10-01,133,104000,4,2,3,4,5,72,4,59,2,33,46800,0,,Active at follow-up
+FG-0477,Historical,2024-07-01,HSE,Safety Advisor,Calgary,Field,Day,Permanent,2017-03-01,88,80000,25,4,5,3,2,79,4,4,0,56,36000,0,,Active at follow-up
+FG-0478,Historical,2024-02-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2009-12-01,170,85000,21,5,2,1,1,69,5,42,3,42,38250,1,2024-04-06,Resigned
+FG-0479,Historical,2026-02-01,Production,Process Engineer,Fort McMurray,Field,Day,Permanent,2020-12-01,62,137000,3,2,4,5,4,75,5,49,0,9,61650,0,,Active at follow-up
+FG-0480,Historical,2025-06-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2010-07-01,179,155000,15,2,3,4,1,78,3,32,2,9,69750,0,,Active at follow-up
+FG-0481,Historical,2024-11-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2018-07-01,76,79000,26,4,4,4,1,74,5,3,2,51,35550,1,2024-11-27,Resigned
+FG-0482,Historical,2024-10-01,Finance,Accountant,Fort McMurray,Office,Day,Permanent,2013-09-01,133,136000,28,5,5,1,1,93,5,42,3,54,61200,0,,Active at follow-up
+FG-0483,Historical,2026-01-01,Production,Production Operator,Fort McMurray,Field,Night,Permanent,2020-11-01,62,124000,22,4,5,2,3,88,5,45,1,30,55800,0,,Active at follow-up
+FG-0484,Historical,2024-12-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Day,Permanent,2013-02-01,142,163000,20,5,1,2,2,48,5,57,2,62,73350,1,2025-01-15,Resigned
+FG-0485,Historical,2024-07-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2021-04-01,39,119000,13,3,1,5,2,46,2,9,0,4,53550,0,,Active at follow-up
+FG-0486,Historical,2026-01-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2022-09-01,40,99000,13,3,1,4,4,63,2,17,3,1,44550,0,,Active at follow-up
+FG-0487,Historical,2024-12-01,Corporate IT,IT Analyst,Grande Prairie,Office,Day,Permanent,2011-08-01,160,116000,2,3,3,4,5,70,4,2,0,34,52200,0,,Active at follow-up
+FG-0488,Historical,2024-01-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2018-12-01,61,95000,22,4,5,5,4,92,5,3,1,48,42750,0,,Active at follow-up
+FG-0489,Historical,2024-06-01,Corporate IT,IT Analyst,Fort McMurray,Office,Day,Permanent,2011-06-01,156,157000,1,2,4,1,5,60,5,44,1,13,70650,0,,Active at follow-up
+FG-0490,Historical,2026-01-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2024-03-01,22,79000,6,4,5,2,4,83,5,35,1,0,35550,0,,Active at follow-up
+FG-0491,Historical,2024-01-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Day,Permanent,2021-11-01,26,83000,11,3,3,4,5,79,5,23,1,6,37350,0,,Active at follow-up
+FG-0492,Historical,2025-10-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Night,Permanent,2022-08-01,38,85000,17,4,1,4,1,36,3,30,0,11,38250,1,2025-12-16,Resigned
+FG-0493,Historical,2026-02-01,Production,Process Engineer,Grande Prairie,Field,Rotational,Permanent,2023-02-01,36,110000,0,2,3,3,2,54,2,1,1,25,49500,0,,Active at follow-up
+FG-0494,Historical,2024-03-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2013-12-01,123,103000,13,4,3,1,3,90,5,22,1,41,46350,0,,Active at follow-up
+FG-0495,Historical,2025-04-01,HSE,Environmental Specialist,Fort McMurray,Field,Night,Permanent,2017-05-01,95,134000,6,2,4,5,5,69,2,45,2,56,60300,0,,Active at follow-up
+FG-0496,Historical,2024-10-01,Drilling,Rig Technician,Fort McMurray,Field,Rotational,Permanent,2016-08-01,98,118000,16,3,1,3,5,59,5,39,5,12,53100,0,,Active at follow-up
+FG-0497,Historical,2025-08-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2016-04-01,112,80000,29,5,4,4,5,95,3,37,2,56,36000,0,,Active at follow-up
+FG-0498,Historical,2024-04-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2010-04-01,168,142000,27,3,5,5,2,97,5,2,1,4,63900,0,,Active at follow-up
+FG-0499,Historical,2025-10-01,Drilling,Rig Technician,Fort McMurray,Field,Day,Permanent,2019-01-01,81,152000,25,4,3,1,2,69,4,13,2,44,68400,0,,Active at follow-up
+FG-0500,Historical,2024-12-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2012-11-01,145,87000,3,3,3,1,1,64,3,13,2,33,39150,1,2025-02-17,Resigned
+FG-0501,Historical,2025-12-01,Drilling,Rig Technician,Fort McMurray,Field,Day,Permanent,2019-10-01,74,144000,2,3,1,4,2,49,5,20,1,46,64800,0,,Active at follow-up
+FG-0502,Historical,2024-11-01,Maintenance,Reliability Engineer,Grande Prairie,Field,Night,Permanent,2023-11-01,12,138000,3,3,4,4,4,78,4,55,0,8,62100,0,,Active at follow-up
+FG-0503,Historical,2024-04-01,Engineering,Mechanical Engineer,Fort McMurray,Office,Day,Permanent,2022-12-01,16,95000,12,1,1,3,4,33,3,20,3,0,42750,0,,Active at follow-up
+FG-0504,Historical,2026-01-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2018-09-01,88,121000,10,3,3,1,1,62,3,5,0,59,54450,1,2026-01-17,Resigned
+FG-0505,Historical,2025-08-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2013-04-01,148,122000,3,2,3,1,4,71,5,49,2,46,54900,0,,Active at follow-up
+FG-0506,Historical,2025-11-01,Drilling,Rig Technician,Fort McMurray,Field,Night,Permanent,2010-11-01,180,107000,15,2,2,5,3,58,3,1,2,56,48150,0,,Active at follow-up
+FG-0507,Historical,2025-10-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2016-10-01,108,152000,19,4,1,5,4,39,2,29,3,72,68400,0,,Active at follow-up
+FG-0508,Historical,2025-08-01,Finance,Accountant,Calgary,Office,Day,Permanent,2020-12-01,56,119000,15,4,1,1,2,49,5,22,3,3,53550,1,2025-09-12,Resigned
+FG-0509,Historical,2025-07-01,HSE,Environmental Specialist,Fort McMurray,Field,Rotational,Permanent,2021-04-01,51,108000,6,2,4,1,3,56,3,39,2,44,48600,1,2025-07-16,Resigned
+FG-0510,Historical,2026-01-01,Engineering,Mechanical Engineer,Grande Prairie,Office,Day,Permanent,2017-10-01,99,104000,24,2,1,1,4,52,4,37,0,55,46800,1,2026-03-08,Resigned
+FG-0511,Historical,2025-01-01,Human Resources,HR Advisor,Fort McMurray,Office,Day,Permanent,2022-03-01,34,128000,22,3,5,3,5,76,3,56,3,26,57600,0,,Active at follow-up
+FG-0512,Historical,2026-05-01,Human Resources,HR Advisor,Grande Prairie,Office,Day,Permanent,2020-10-01,67,84000,8,3,2,3,1,47,3,45,0,12,37800,1,2026-07-21,Resigned
+FG-0513,Historical,2025-12-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Rotational,Permanent,2019-04-01,80,83000,16,3,3,2,2,67,3,57,0,59,37350,0,,Active at follow-up
+FG-0514,Historical,2026-05-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2014-01-01,148,74000,8,2,5,3,1,100,5,47,0,47,33300,0,,Active at follow-up
+FG-0515,Historical,2025-11-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2018-05-01,90,141000,7,2,3,1,2,70,3,59,0,64,63450,0,,Active at follow-up
+FG-0516,Historical,2024-10-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2013-05-01,137,78000,1,2,3,5,5,73,4,8,1,32,35100,0,,Active at follow-up
+FG-0517,Historical,2025-03-01,Engineering,Mechanical Engineer,Grande Prairie,Office,Day,Permanent,2012-02-01,157,124000,22,4,1,3,5,63,5,13,0,23,55800,1,2025-05-07,Resigned
+FG-0518,Historical,2025-07-01,Production,Process Engineer,Grande Prairie,Field,Day,Permanent,2016-11-01,104,127000,7,3,2,4,2,34,5,59,2,63,57150,0,,Active at follow-up
+FG-0519,Historical,2026-06-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2019-11-01,79,96000,28,5,3,2,4,75,2,7,1,15,43200,1,2026-07-01,Resigned
+FG-0520,Historical,2024-04-01,Production,Production Operator,Grande Prairie,Field,Night,Permanent,2022-01-01,27,131000,25,4,5,4,4,90,3,36,3,10,58950,0,,Active at follow-up
+FG-0521,Historical,2026-05-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2024-02-01,27,103000,27,4,1,5,1,39,2,57,1,14,46350,1,2026-06-18,Resigned
+FG-0522,Historical,2025-06-01,Drilling,Drilling Engineer,Calgary,Field,Night,Permanent,2018-06-01,84,164000,25,5,3,3,3,82,5,58,1,18,73800,0,,Active at follow-up
+FG-0523,Historical,2025-03-01,HSE,Environmental Specialist,Fort McMurray,Field,Night,Permanent,2021-07-01,44,72000,7,3,4,4,1,85,2,11,1,9,32400,1,2025-04-24,Resigned
+FG-0524,Historical,2024-03-01,Drilling,Rig Technician,Fort McMurray,Field,Rotational,Permanent,2020-05-01,46,83000,18,3,1,3,3,41,2,2,0,4,37350,1,2024-05-07,Resigned
+FG-0525,Historical,2024-10-01,Finance,Accountant,Calgary,Office,Day,Permanent,2020-01-01,57,80000,10,3,1,3,1,41,3,41,2,1,36000,1,2024-11-11,Resigned
+FG-0526,Historical,2024-01-01,Finance,Accountant,Calgary,Office,Day,Permanent,2020-05-01,44,79000,6,3,5,5,4,81,3,41,4,25,35550,0,,Active at follow-up
+FG-0527,Historical,2024-11-01,Drilling,Drilling Engineer,Calgary,Field,Rotational,Permanent,2012-03-01,152,114000,8,4,2,4,5,33,2,3,0,48,51300,0,,Active at follow-up
+FG-0528,Historical,2024-05-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2016-11-01,90,133000,27,4,2,5,1,65,2,38,0,0,59850,0,,Active at follow-up
+FG-0529,Historical,2025-11-01,Engineering,Mechanical Engineer,Fort McMurray,Office,Day,Permanent,2019-01-01,82,137000,7,2,1,5,3,57,2,54,4,50,61650,0,,Active at follow-up
+FG-0530,Historical,2024-07-01,Drilling,Drilling Engineer,Grande Prairie,Field,Day,Permanent,2015-01-01,114,138000,11,3,5,5,4,89,2,7,3,72,62100,0,,Active at follow-up
+FG-0531,Historical,2024-10-01,Finance,Accountant,Calgary,Office,Day,Permanent,2023-06-01,16,78000,25,5,1,2,3,32,5,28,1,4,35100,0,,Active at follow-up
+FG-0532,Historical,2025-06-01,HSE,Environmental Specialist,Calgary,Field,Day,Permanent,2020-11-01,55,105000,30,4,2,2,5,53,2,55,2,8,47250,1,2025-07-19,Resigned
+FG-0533,Historical,2024-03-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2017-07-01,80,119000,1,1,1,4,4,55,4,45,3,1,53550,0,,Active at follow-up
+FG-0534,Historical,2024-01-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2016-01-01,96,134000,5,2,2,3,1,54,3,19,3,59,60300,1,2024-02-05,Resigned
+FG-0535,Historical,2024-08-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2012-03-01,149,104000,16,3,1,2,5,51,3,41,2,60,46800,0,,Active at follow-up
+FG-0536,Historical,2025-08-01,Maintenance,Maintenance Technician,Calgary,Field,Day,Permanent,2017-07-01,97,149000,21,4,3,4,3,51,3,21,2,16,67050,0,,Active at follow-up
+FG-0537,Historical,2026-06-01,Drilling,Drilling Engineer,Fort McMurray,Field,Night,Permanent,2012-02-01,172,80000,12,3,4,4,2,83,5,60,5,53,36000,0,,Active at follow-up
+FG-0538,Historical,2024-12-01,Production,Production Operator,Fort McMurray,Field,Rotational,Permanent,2020-11-01,49,104000,15,4,3,4,4,50,3,30,0,35,46800,0,,Active at follow-up
+FG-0539,Historical,2025-01-01,Production,Production Operator,Grande Prairie,Field,Rotational,Permanent,2019-05-01,68,118000,15,4,4,3,1,71,4,13,0,66,53100,1,2025-03-16,Resigned
+FG-0540,Historical,2025-04-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2016-12-01,100,93000,12,2,2,2,5,53,2,5,2,15,41850,1,2025-06-22,Resigned
+FG-0541,Historical,2024-04-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2017-09-01,79,113000,4,2,5,5,1,90,2,5,0,21,50850,0,,Active at follow-up
+FG-0542,Historical,2026-07-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2012-11-01,164,111000,29,5,3,1,1,67,3,19,2,0,49950,0,,Active at follow-up
+FG-0543,Historical,2024-06-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2013-07-01,131,148000,6,3,3,5,2,87,3,22,1,31,66600,1,2024-07-30,Resigned
+FG-0544,Historical,2025-04-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2018-05-01,83,125000,25,3,2,5,2,36,4,42,2,72,56250,0,,Active at follow-up
+FG-0545,Historical,2026-04-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2022-01-01,51,101000,17,3,1,3,5,21,2,12,2,9,45450,1,2026-06-03,Resigned
+FG-0546,Historical,2024-09-01,Drilling,Rig Technician,Fort McMurray,Field,Rotational,Permanent,2010-12-01,165,103000,23,4,4,5,5,89,2,36,0,36,46350,0,,Active at follow-up
+FG-0547,Historical,2025-07-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2015-03-01,124,163000,22,4,2,5,1,60,3,14,0,37,73350,1,2025-09-25,Resigned
+FG-0548,Historical,2024-10-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2022-01-01,33,154000,17,3,3,3,1,52,3,18,1,21,69300,0,,Active at follow-up
+FG-0549,Historical,2025-09-01,Finance,Accountant,Calgary,Office,Day,Permanent,2019-09-01,72,120000,19,4,2,5,1,64,3,18,2,50,54000,0,,Active at follow-up
+FG-0550,Historical,2024-03-01,Logistics,Logistics Coordinator,Fort McMurray,Office,Day,Permanent,2011-05-01,154,141000,11,2,5,5,2,80,4,14,1,55,63450,0,,Active at follow-up
+FG-0551,Historical,2025-04-01,HSE,Environmental Specialist,Grande Prairie,Field,Night,Permanent,2014-08-01,128,84000,28,5,2,4,3,53,4,55,2,60,37800,1,2025-06-09,Resigned
+FG-0552,Historical,2026-03-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2015-09-01,126,114000,19,4,1,4,3,49,3,20,3,38,51300,1,2026-05-29,Resigned
+FG-0553,Historical,2025-08-01,Production,Process Engineer,Grande Prairie,Field,Rotational,Permanent,2019-01-01,79,96000,21,5,1,3,3,51,5,42,2,15,43200,1,2025-08-09,Resigned
+FG-0554,Historical,2026-03-01,Drilling,Rig Technician,Fort McMurray,Field,Day,Permanent,2013-04-01,155,154000,15,3,1,3,3,60,5,8,4,25,69300,1,2026-03-29,Resigned
+FG-0555,Historical,2024-03-01,Drilling,Drilling Engineer,Calgary,Field,Day,Permanent,2021-10-01,29,102000,7,2,3,4,3,56,2,22,3,24,45900,0,,Active at follow-up
+FG-0556,Historical,2024-04-01,Maintenance,Maintenance Technician,Grande Prairie,Field,Rotational,Permanent,2014-11-01,113,109000,26,4,4,5,1,100,5,21,3,23,49050,0,,Active at follow-up
+FG-0557,Historical,2025-01-01,Human Resources,HR Advisor,Fort McMurray,Office,Day,Permanent,2016-01-01,108,99000,5,2,2,2,1,71,5,16,3,24,44550,1,2025-03-27,Resigned
+FG-0558,Historical,2026-07-01,Production,Production Operator,Fort McMurray,Field,Rotational,Permanent,2024-11-01,20,72000,20,4,5,5,4,100,3,27,3,11,32400,0,,Active at follow-up
+FG-0559,Historical,2024-04-01,Maintenance,Maintenance Technician,Calgary,Field,Night,Permanent,2012-08-01,140,118000,13,3,5,4,3,100,3,49,1,16,53100,0,,Active at follow-up
+FG-0560,Historical,2025-06-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2015-02-01,124,87000,25,5,3,5,2,86,3,14,3,11,39150,0,,Active at follow-up
+FG-0561,Historical,2024-10-01,HSE,Safety Advisor,Fort McMurray,Field,Rotational,Permanent,2017-12-01,82,72000,28,3,4,3,2,71,3,17,1,57,32400,1,2024-10-31,Resigned
+FG-0562,Historical,2024-03-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2022-09-01,18,83000,4,3,1,5,4,43,4,5,3,6,37350,0,,Active at follow-up
+FG-0563,Historical,2026-02-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2018-01-01,97,108000,16,3,5,5,3,100,5,53,2,28,48600,0,,Active at follow-up
+FG-0564,Historical,2024-11-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2012-08-01,147,80000,10,3,1,1,1,64,4,54,4,43,36000,1,2024-12-04,Resigned
+FG-0565,Historical,2026-04-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2017-01-01,111,105000,4,3,2,2,1,56,3,41,1,34,47250,0,,Active at follow-up
+FG-0566,Historical,2024-08-01,Logistics,Logistics Coordinator,Fort McMurray,Office,Day,Permanent,2018-12-01,68,139000,18,3,3,1,3,56,2,56,1,48,62550,1,2024-08-21,Resigned
+FG-0567,Historical,2025-09-01,Production,Production Operator,Fort McMurray,Field,Rotational,Permanent,2022-09-01,36,94000,7,3,5,4,4,94,5,55,1,14,42300,0,,Active at follow-up
+FG-0568,Historical,2026-07-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2015-12-01,127,123000,28,3,2,5,4,72,5,60,3,67,55350,0,,Active at follow-up
+FG-0569,Historical,2024-07-01,Drilling,Drilling Engineer,Grande Prairie,Field,Day,Permanent,2022-07-01,24,130000,21,5,5,3,3,89,5,7,1,24,58500,0,,Active at follow-up
+FG-0570,Historical,2024-02-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2019-09-01,53,143000,21,5,5,5,1,71,5,7,0,47,64350,0,,Active at follow-up
+FG-0571,Historical,2026-01-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Rotational,Permanent,2017-08-01,101,149000,17,3,1,1,5,33,3,52,2,38,67050,0,,Active at follow-up
+FG-0572,Historical,2026-04-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2013-08-01,152,162000,8,4,3,2,4,75,4,37,6,61,72900,0,,Active at follow-up
+FG-0573,Historical,2025-08-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2019-01-01,79,122000,18,4,2,2,4,71,5,44,2,57,54900,1,2025-08-18,Resigned
+FG-0574,Historical,2026-03-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2022-10-01,41,107000,24,4,5,1,1,87,2,5,2,23,48150,0,,Active at follow-up
+FG-0575,Historical,2024-02-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2020-10-01,40,132000,24,4,3,4,2,47,3,14,3,13,59400,0,,Active at follow-up
+FG-0576,Historical,2025-03-01,HSE,Safety Advisor,Fort McMurray,Field,Day,Permanent,2023-04-01,23,124000,30,5,3,1,2,56,4,32,2,9,55800,1,2025-05-23,Resigned
+FG-0577,Historical,2024-04-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2013-03-01,133,81000,7,2,1,1,1,68,4,23,2,50,36450,1,2024-06-14,Resigned
+FG-0578,Historical,2025-05-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2024-08-01,9,85000,8,3,5,2,1,79,2,21,4,9,38250,0,,Active at follow-up
+FG-0579,Historical,2025-11-01,HSE,Safety Advisor,Calgary,Field,Rotational,Permanent,2016-09-01,110,135000,16,4,5,5,3,100,4,39,1,55,60750,0,,Active at follow-up
+FG-0580,Historical,2025-04-01,HSE,Environmental Specialist,Fort McMurray,Field,Day,Permanent,2023-07-01,21,74000,28,4,5,4,5,93,4,55,2,11,33300,0,,Active at follow-up
+FG-0581,Historical,2024-09-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2023-10-01,11,92000,11,3,5,3,3,74,4,45,1,3,41400,0,,Active at follow-up
+FG-0582,Historical,2024-10-01,Drilling,Drilling Engineer,Grande Prairie,Field,Night,Permanent,2018-01-01,81,93000,30,5,2,2,3,67,4,23,1,62,41850,1,2024-11-06,Resigned
+FG-0583,Historical,2026-01-01,HSE,Safety Advisor,Fort McMurray,Field,Day,Permanent,2016-01-01,120,109000,26,4,3,2,2,64,3,5,2,30,49050,1,2026-03-09,Resigned
+FG-0584,Historical,2024-05-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2023-06-01,11,149000,6,2,5,4,2,93,5,52,2,5,67050,0,,Active at follow-up
+FG-0585,Historical,2026-03-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2024-12-01,15,153000,5,3,1,5,4,59,4,26,2,5,68850,0,,Active at follow-up
+FG-0586,Historical,2026-04-01,HSE,Safety Advisor,Fort McMurray,Field,Day,Permanent,2019-04-01,84,164000,8,4,1,3,1,25,5,51,3,19,73800,1,2026-05-29,Resigned
+FG-0587,Historical,2024-09-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2022-01-01,32,109000,2,2,4,1,2,64,4,20,1,1,49050,0,,Active at follow-up
+FG-0588,Historical,2025-10-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2018-11-01,83,133000,2,2,2,1,5,63,5,22,1,57,59850,1,2025-12-12,Resigned
+FG-0589,Historical,2025-12-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2024-03-01,21,113000,12,3,3,5,2,56,3,27,1,8,50850,0,,Active at follow-up
+FG-0590,Historical,2026-01-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2022-02-01,47,161000,4,2,2,4,5,78,5,20,1,14,72450,1,2026-03-09,Resigned
+FG-0591,Historical,2024-10-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Night,Permanent,2022-11-01,23,159000,12,2,4,3,3,80,5,19,2,23,71550,0,,Active at follow-up
+FG-0592,Historical,2025-03-01,Logistics,Logistics Coordinator,Fort McMurray,Office,Day,Permanent,2023-11-01,16,76000,1,1,5,2,5,89,2,12,4,9,34200,0,,Active at follow-up
+FG-0593,Historical,2025-01-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2021-05-01,44,129000,17,4,5,4,1,98,2,23,2,32,58050,0,,Active at follow-up
+FG-0594,Historical,2026-03-01,Maintenance,Maintenance Technician,Grande Prairie,Field,Day,Permanent,2022-02-01,49,118000,15,3,3,5,4,79,4,29,1,0,53100,0,,Active at follow-up
+FG-0595,Historical,2025-02-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2010-03-01,179,132000,14,3,2,3,5,56,3,10,4,71,59400,0,,Active at follow-up
+FG-0596,Historical,2025-01-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2013-10-01,135,77000,10,2,5,2,5,70,4,9,2,72,34650,0,,Active at follow-up
+FG-0597,Historical,2026-02-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2024-11-01,15,124000,8,2,5,4,5,89,3,39,2,1,55800,0,,Active at follow-up
+FG-0598,Historical,2024-04-01,Drilling,Drilling Engineer,Fort McMurray,Field,Rotational,Permanent,2022-02-01,26,130000,28,4,5,1,4,100,2,21,2,5,58500,0,,Active at follow-up
+FG-0599,Historical,2026-03-01,Human Resources,Recruitment Specialist,Grande Prairie,Office,Day,Permanent,2021-11-01,52,149000,14,4,4,1,4,75,3,5,3,36,67050,0,,Active at follow-up
+FG-0600,Historical,2025-01-01,Drilling,Rig Technician,Grande Prairie,Field,Rotational,Permanent,2016-06-01,103,151000,20,4,1,3,3,50,2,38,4,55,67950,0,,Active at follow-up
+FG-0601,Current,2026-12-01,Drilling,Drilling Engineer,Grande Prairie,Field,Night,Permanent,2013-01-01,167,114000,22,4,4,1,5,98,4,21,3,15,51300,,,Active
+FG-0602,Current,2026-12-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2016-06-01,126,95000,10,3,2,1,3,50,5,4,2,14,42750,,,Active
+FG-0603,Current,2026-12-01,Finance,Accountant,Calgary,Office,Day,Permanent,2020-04-01,80,105000,30,5,3,4,2,52,3,17,3,33,47250,,,Active
+FG-0604,Current,2026-12-01,Finance,Accountant,Calgary,Office,Day,Permanent,2025-01-01,23,132000,20,4,1,5,5,46,5,47,2,14,59400,,,Active
+FG-0605,Current,2026-12-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2017-06-01,114,142000,30,5,4,3,5,78,5,55,0,57,63900,,,Active
+FG-0606,Current,2026-12-01,HSE,Safety Advisor,Calgary,Field,Night,Permanent,2023-03-01,45,109000,30,5,4,5,4,80,3,17,2,4,49050,,,Active
+FG-0607,Current,2026-12-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2012-09-01,171,155000,28,3,4,2,5,60,4,11,0,30,69750,,,Active
+FG-0608,Current,2026-12-01,Finance,Financial Analyst,Fort McMurray,Office,Day,Permanent,2026-01-01,11,74000,28,5,1,4,5,23,4,2,1,3,33300,,,Active
+FG-0609,Current,2026-12-01,Finance,Accountant,Fort McMurray,Office,Day,Permanent,2013-02-01,166,115000,13,3,3,5,1,72,5,16,2,35,51750,,,Active
+FG-0610,Current,2026-12-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2011-12-01,180,114000,25,3,2,3,3,36,2,9,2,63,51300,,,Active
+FG-0611,Current,2026-12-01,Production,Process Engineer,Fort McMurray,Field,Night,Permanent,2018-01-01,107,101000,7,1,1,5,3,47,3,31,2,16,45450,,,Active
+FG-0612,Current,2026-12-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Night,Permanent,2012-03-01,177,87000,14,2,2,2,3,48,4,26,3,17,39150,,,Active
+FG-0613,Current,2026-12-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2022-06-01,54,111000,20,4,5,4,3,100,4,29,2,14,49950,,,Active
+FG-0614,Current,2026-12-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2021-11-01,61,138000,11,3,3,1,3,78,2,18,1,47,62100,,,Active
+FG-0615,Current,2026-12-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2025-04-01,20,150000,18,4,1,1,2,54,2,24,2,19,67500,,,Active
+FG-0616,Current,2026-12-01,Maintenance,Reliability Engineer,Grande Prairie,Field,Night,Permanent,2026-05-01,7,97000,13,2,4,3,3,64,5,27,0,4,43650,,,Active
+FG-0617,Current,2026-12-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2011-12-01,180,74000,6,4,2,2,3,72,2,31,0,38,33300,,,Active
+FG-0618,Current,2026-12-01,HSE,Environmental Specialist,Fort McMurray,Field,Day,Permanent,2023-08-01,40,110000,6,2,3,2,3,76,2,4,2,40,49500,,,Active
+FG-0619,Current,2026-12-01,Engineering,Project Engineer,Grande Prairie,Office,Day,Permanent,2020-02-01,82,77000,9,4,3,3,3,92,5,56,4,26,34650,,,Active
+FG-0620,Current,2026-12-01,HSE,Environmental Specialist,Fort McMurray,Field,Day,Permanent,2025-06-01,18,82000,30,5,2,5,3,53,4,53,2,16,36900,,,Active
+FG-0621,Current,2026-12-01,HSE,Safety Advisor,Fort McMurray,Field,Day,Permanent,2017-11-01,109,149000,18,3,4,1,4,95,2,36,2,4,67050,,,Active
+FG-0622,Current,2026-12-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2025-06-01,18,146000,15,4,3,3,2,89,5,48,3,7,65700,,,Active
+FG-0623,Current,2026-12-01,Human Resources,HR Advisor,Fort McMurray,Office,Day,Permanent,2019-05-01,91,147000,13,4,1,4,5,41,3,53,1,57,66150,,,Active
+FG-0624,Current,2026-12-01,HSE,Environmental Specialist,Grande Prairie,Field,Night,Permanent,2016-01-01,131,114000,7,3,1,5,5,36,2,44,3,17,51300,,,Active
+FG-0625,Current,2026-12-01,HSE,Environmental Specialist,Grande Prairie,Field,Night,Permanent,2019-03-01,93,162000,15,4,2,1,3,51,5,32,1,67,72900,,,Active
+FG-0626,Current,2026-12-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2020-04-01,80,101000,5,2,1,4,4,42,2,17,0,18,45450,,,Active
+FG-0627,Current,2026-12-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2015-10-01,134,77000,5,3,5,1,2,88,4,10,1,47,34650,,,Active
+FG-0628,Current,2026-12-01,Drilling,Drilling Engineer,Fort McMurray,Field,Rotational,Permanent,2020-11-01,73,163000,10,4,4,2,4,65,3,7,2,40,73350,,,Active
+FG-0629,Current,2026-12-01,Maintenance,Maintenance Technician,Grande Prairie,Field,Rotational,Permanent,2025-08-01,16,125000,2,3,3,3,1,48,3,9,2,4,56250,,,Active
+FG-0630,Current,2026-12-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2025-09-01,15,158000,12,3,5,2,5,78,5,2,2,13,71100,,,Active
+FG-0631,Current,2026-12-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2020-01-01,83,102000,1,3,2,4,2,68,4,9,0,33,45900,,,Active
+FG-0632,Current,2026-12-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2025-06-01,18,129000,21,3,4,4,5,47,2,29,0,18,58050,,,Active
+FG-0633,Current,2026-12-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2018-12-01,96,154000,29,3,1,2,5,52,5,58,0,58,69300,,,Active
+FG-0634,Current,2026-12-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2014-01-01,155,164000,22,5,3,5,4,75,2,46,2,69,73800,,,Active
+FG-0635,Current,2026-12-01,HSE,Safety Advisor,Fort McMurray,Field,Rotational,Permanent,2016-07-01,125,127000,16,3,4,3,3,86,4,0,3,25,57150,,,Active
+FG-0636,Current,2026-12-01,Logistics,Supply Chain Analyst,Fort McMurray,Office,Day,Permanent,2021-03-01,69,156000,8,3,5,3,5,99,5,22,3,18,70200,,,Active
+FG-0637,Current,2026-12-01,Human Resources,Recruitment Specialist,Fort McMurray,Office,Day,Permanent,2020-03-01,81,163000,29,5,3,5,2,80,5,50,3,37,73350,,,Active
+FG-0638,Current,2026-12-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2025-12-01,12,74000,2,3,4,3,5,83,4,18,1,1,33300,,,Active
+FG-0639,Current,2026-12-01,Maintenance,Reliability Engineer,Grande Prairie,Field,Rotational,Permanent,2012-09-01,171,82000,27,4,5,4,2,98,3,22,5,60,36900,,,Active
+FG-0640,Current,2026-12-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2020-03-01,81,137000,24,3,5,3,4,96,2,29,4,29,61650,,,Active
+FG-0641,Current,2026-12-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2024-02-01,34,87000,28,3,2,3,3,68,4,32,5,8,39150,,,Active
+FG-0642,Current,2026-12-01,Maintenance,Maintenance Technician,Grande Prairie,Field,Night,Permanent,2016-06-01,126,72000,13,2,1,5,2,29,2,16,2,54,32400,,,Active
+FG-0643,Current,2026-12-01,Finance,Accountant,Calgary,Office,Day,Permanent,2021-12-01,60,112000,30,4,5,4,1,51,4,31,0,47,50400,,,Active
+FG-0644,Current,2026-12-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2012-10-01,170,147000,24,4,1,2,3,41,5,8,2,50,66150,,,Active
+FG-0645,Current,2026-12-01,Drilling,Rig Technician,Fort McMurray,Field,Day,Permanent,2019-11-01,85,116000,11,1,2,5,1,73,2,58,5,24,52200,,,Active
+FG-0646,Current,2026-12-01,HSE,Safety Advisor,Grande Prairie,Field,Day,Permanent,2015-06-01,138,121000,11,3,3,3,5,68,5,19,2,35,54450,,,Active
+FG-0647,Current,2026-12-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2019-01-01,95,72000,17,4,3,2,5,64,3,58,3,0,32400,,,Active
+FG-0648,Current,2026-12-01,Human Resources,Recruitment Specialist,Grande Prairie,Office,Day,Permanent,2019-04-01,92,112000,14,3,3,3,1,72,5,4,0,50,50400,,,Active
+FG-0649,Current,2026-12-01,HSE,Environmental Specialist,Fort McMurray,Field,Night,Permanent,2021-08-01,64,82000,28,5,5,4,4,87,2,46,4,59,36900,,,Active
+FG-0650,Current,2026-12-01,Production,Production Operator,Fort McMurray,Field,Rotational,Permanent,2019-10-01,86,80000,30,5,4,5,4,86,4,42,4,22,36000,,,Active
+FG-0651,Current,2026-12-01,Drilling,Rig Technician,Calgary,Field,Rotational,Permanent,2014-11-01,145,101000,14,4,4,4,4,86,3,20,1,39,45450,,,Active
+FG-0652,Current,2026-12-01,Drilling,Drilling Engineer,Grande Prairie,Field,Rotational,Permanent,2020-04-01,80,160000,0,1,3,5,3,77,4,19,4,12,72000,,,Active
+FG-0653,Current,2026-12-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2019-11-01,85,124000,3,2,2,4,4,37,3,11,2,2,55800,,,Active
+FG-0654,Current,2026-12-01,Maintenance,Maintenance Technician,Grande Prairie,Field,Day,Permanent,2020-06-01,78,129000,0,1,2,3,4,49,2,45,1,47,58050,,,Active
+FG-0655,Current,2026-12-01,Production,Process Engineer,Grande Prairie,Field,Day,Permanent,2021-02-01,70,82000,9,2,3,4,4,64,2,9,2,57,36900,,,Active
+FG-0656,Current,2026-12-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2023-09-01,39,124000,17,3,3,1,5,66,3,57,0,31,55800,,,Active
+FG-0657,Current,2026-12-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Night,Permanent,2023-01-01,47,157000,22,4,5,5,2,93,5,31,1,9,70650,,,Active
+FG-0658,Current,2026-12-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2026-06-01,6,101000,12,2,3,1,4,83,5,60,1,4,45450,,,Active
+FG-0659,Current,2026-12-01,Drilling,Rig Technician,Calgary,Field,Rotational,Permanent,2021-03-01,69,158000,26,5,3,2,4,50,4,46,4,11,71100,,,Active
+FG-0660,Current,2026-12-01,HSE,Safety Advisor,Grande Prairie,Field,Night,Permanent,2015-06-01,138,136000,16,4,4,1,5,78,3,7,3,35,61200,,,Active
+FG-0661,Current,2026-12-01,Production,Production Operator,Fort McMurray,Field,Rotational,Permanent,2014-09-01,147,114000,1,2,3,3,4,52,5,58,1,4,51300,,,Active
+FG-0662,Current,2026-12-01,Drilling,Drilling Engineer,Fort McMurray,Field,Rotational,Permanent,2019-09-01,87,84000,28,4,2,3,2,52,3,49,3,28,37800,,,Active
+FG-0663,Current,2026-12-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2022-07-01,53,155000,7,2,5,4,2,75,5,47,1,2,69750,,,Active
+FG-0664,Current,2026-12-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2014-12-01,144,86000,11,2,4,4,1,100,4,28,1,12,38700,,,Active
+FG-0665,Current,2026-12-01,Production,Production Operator,Grande Prairie,Field,Night,Permanent,2016-08-01,124,150000,3,2,1,2,5,52,3,20,2,48,67500,,,Active
+FG-0666,Current,2026-12-01,Finance,Accountant,Calgary,Office,Day,Permanent,2024-06-01,30,122000,24,5,1,1,3,36,2,7,2,15,54900,,,Active
+FG-0667,Current,2026-12-01,Finance,Accountant,Calgary,Office,Day,Permanent,2018-08-01,100,90000,9,4,1,1,5,57,2,59,0,54,40500,,,Active
+FG-0668,Current,2026-12-01,Logistics,Logistics Coordinator,Grande Prairie,Office,Day,Permanent,2026-02-01,10,97000,17,5,5,4,2,92,4,50,1,5,43650,,,Active
+FG-0669,Current,2026-12-01,Drilling,Rig Technician,Grande Prairie,Field,Rotational,Permanent,2016-07-01,125,133000,19,3,4,5,3,85,5,49,1,43,59850,,,Active
+FG-0670,Current,2026-12-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2022-02-01,58,86000,5,3,5,4,5,66,2,33,2,41,38700,,,Active
+FG-0671,Current,2026-12-01,Production,Production Operator,Grande Prairie,Field,Day,Permanent,2018-03-01,105,86000,23,4,5,5,1,89,5,49,2,36,38700,,,Active
+FG-0672,Current,2026-12-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2020-07-01,77,155000,17,2,3,5,4,67,3,11,0,20,69750,,,Active
+FG-0673,Current,2026-12-01,Corporate IT,IT Analyst,Fort McMurray,Office,Day,Permanent,2012-09-01,171,139000,5,2,3,5,2,95,4,55,0,62,62550,,,Active
+FG-0674,Current,2026-12-01,HSE,Safety Advisor,Grande Prairie,Field,Day,Permanent,2014-03-01,153,105000,24,4,2,5,1,81,2,12,2,15,47250,,,Active
+FG-0675,Current,2026-12-01,Drilling,Drilling Engineer,Calgary,Field,Night,Permanent,2019-11-01,85,162000,13,3,5,1,5,99,5,8,3,43,72900,,,Active
+FG-0676,Current,2026-12-01,Human Resources,HR Advisor,Fort McMurray,Office,Day,Permanent,2022-04-01,56,154000,27,4,1,3,1,35,2,14,0,32,69300,,,Active
+FG-0677,Current,2026-12-01,Corporate IT,IT Analyst,Fort McMurray,Office,Day,Permanent,2025-07-01,17,138000,13,4,1,3,2,54,4,20,3,10,62100,,,Active
+FG-0678,Current,2026-12-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2020-03-01,81,93000,25,4,4,4,5,90,4,54,2,42,41850,,,Active
+FG-0679,Current,2026-12-01,Finance,Accountant,Calgary,Office,Day,Permanent,2023-01-01,47,123000,28,5,2,5,5,63,2,56,2,16,55350,,,Active
+FG-0680,Current,2026-12-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2023-12-01,36,95000,10,3,4,2,3,84,5,37,0,4,42750,,,Active
+FG-0681,Current,2026-12-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2017-12-01,108,82000,19,4,2,5,1,49,3,13,1,72,36900,,,Active
+FG-0682,Current,2026-12-01,Finance,Accountant,Calgary,Office,Day,Permanent,2014-04-01,152,80000,2,2,2,5,5,63,5,58,4,65,36000,,,Active
+FG-0683,Current,2026-12-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2016-08-01,124,108000,22,4,1,2,3,58,5,9,3,15,48600,,,Active
+FG-0684,Current,2026-12-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2016-09-01,123,115000,17,3,2,2,1,50,2,48,1,19,51750,,,Active
+FG-0685,Current,2026-12-01,Production,Process Engineer,Fort McMurray,Field,Night,Permanent,2025-06-01,18,162000,18,4,5,1,2,77,5,29,1,2,72900,,,Active
+FG-0686,Current,2026-12-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2016-10-01,122,160000,4,2,4,4,5,72,4,54,5,17,72000,,,Active
+FG-0687,Current,2026-12-01,Finance,Accountant,Calgary,Office,Day,Permanent,2019-07-01,89,92000,7,2,4,3,1,67,5,53,0,68,41400,,,Active
+FG-0688,Current,2026-12-01,Corporate IT,IT Analyst,Fort McMurray,Office,Day,Permanent,2016-10-01,122,122000,28,4,5,1,2,80,4,2,3,52,54900,,,Active
+FG-0689,Current,2026-12-01,Drilling,Drilling Engineer,Fort McMurray,Field,Night,Permanent,2015-10-01,134,126000,9,2,3,4,4,44,4,44,0,6,56700,,,Active
+FG-0690,Current,2026-12-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2020-12-01,72,151000,7,2,5,5,2,89,4,19,1,28,67950,,,Active
+FG-0691,Current,2026-12-01,Production,Process Engineer,Grande Prairie,Field,Day,Permanent,2023-09-01,39,98000,29,5,4,5,3,84,4,27,1,18,44100,,,Active
+FG-0692,Current,2026-12-01,Logistics,Logistics Coordinator,Fort McMurray,Office,Day,Permanent,2024-10-01,26,91000,7,3,2,2,1,40,2,18,3,0,40950,,,Active
+FG-0693,Current,2026-12-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2025-10-01,14,153000,14,3,2,3,4,44,4,32,2,12,68850,,,Active
+FG-0694,Current,2026-12-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2018-05-01,103,163000,29,3,5,5,3,84,3,50,1,67,73350,,,Active
+FG-0695,Current,2026-12-01,HSE,Safety Advisor,Grande Prairie,Field,Day,Permanent,2024-12-01,24,148000,19,4,1,4,1,39,3,44,2,12,66600,,,Active
+FG-0696,Current,2026-12-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Day,Permanent,2026-01-01,11,135000,21,4,2,3,3,59,2,50,4,6,60750,,,Active
+FG-0697,Current,2026-12-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2023-06-01,42,94000,14,3,1,3,2,47,5,12,2,24,42300,,,Active
+FG-0698,Current,2026-12-01,HSE,Environmental Specialist,Fort McMurray,Field,Night,Permanent,2025-12-01,12,149000,6,3,1,5,3,56,2,9,4,9,67050,,,Active
+FG-0699,Current,2026-12-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2014-05-01,151,121000,9,3,5,1,3,88,5,56,0,72,54450,,,Active
+FG-0700,Current,2026-12-01,HSE,Safety Advisor,Calgary,Field,Day,Permanent,2013-12-01,156,81000,28,5,5,1,5,93,3,3,2,39,36450,,,Active
+FG-0701,Current,2026-12-01,Logistics,Logistics Coordinator,Fort McMurray,Office,Day,Permanent,2018-01-01,107,98000,27,5,3,5,5,92,4,12,0,51,44100,,,Active
+FG-0702,Current,2026-12-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2018-12-01,96,112000,17,4,5,5,5,78,3,9,1,41,50400,,,Active
+FG-0703,Current,2026-12-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2012-03-01,177,156000,6,4,1,3,3,40,5,60,1,69,70200,,,Active
+FG-0704,Current,2026-12-01,Drilling,Rig Technician,Grande Prairie,Field,Night,Permanent,2022-07-01,53,135000,25,4,3,3,5,65,2,37,2,25,60750,,,Active
+FG-0705,Current,2026-12-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Day,Permanent,2024-11-01,25,164000,7,1,3,3,2,69,3,45,0,19,73800,,,Active
+FG-0706,Current,2026-12-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2021-10-01,62,80000,6,2,3,1,1,73,4,2,2,62,36000,,,Active
+FG-0707,Current,2026-12-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2021-08-01,64,80000,16,4,2,5,5,47,4,28,1,63,36000,,,Active
+FG-0708,Current,2026-12-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2021-09-01,63,97000,13,4,1,4,1,42,4,18,2,23,43650,,,Active
+FG-0709,Current,2026-12-01,Corporate IT,IT Analyst,Fort McMurray,Office,Day,Permanent,2013-02-01,166,108000,25,4,3,3,5,50,5,26,2,15,48600,,,Active
+FG-0710,Current,2026-12-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2015-12-01,132,109000,4,2,4,5,4,78,4,50,3,51,49050,,,Active
+FG-0711,Current,2026-12-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2024-06-01,30,106000,22,5,5,4,3,85,2,60,2,13,47700,,,Active
+FG-0712,Current,2026-12-01,Finance,Financial Analyst,Fort McMurray,Office,Day,Permanent,2026-02-01,10,139000,18,5,3,4,4,59,3,42,4,0,62550,,,Active
+FG-0713,Current,2026-12-01,HSE,Environmental Specialist,Fort McMurray,Field,Night,Permanent,2022-06-01,54,97000,0,2,2,2,3,39,3,24,0,18,43650,,,Active
+FG-0714,Current,2026-12-01,Maintenance,Reliability Engineer,Grande Prairie,Field,Day,Permanent,2023-10-01,38,145000,19,4,5,5,1,81,4,29,5,32,65250,,,Active
+FG-0715,Current,2026-12-01,Maintenance,Reliability Engineer,Grande Prairie,Field,Night,Permanent,2019-12-01,84,88000,11,2,1,5,2,42,5,39,1,70,39600,,,Active
+FG-0716,Current,2026-12-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2016-05-01,127,116000,17,3,5,4,5,100,5,7,0,24,52200,,,Active
+FG-0717,Current,2026-12-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2017-04-01,116,137000,17,3,5,1,5,88,3,46,1,40,61650,,,Active
+FG-0718,Current,2026-12-01,Finance,Accountant,Calgary,Office,Day,Permanent,2015-02-01,142,115000,30,5,3,2,3,75,5,7,1,71,51750,,,Active
+FG-0719,Current,2026-12-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2020-08-01,76,99000,24,3,1,1,4,37,5,47,1,10,44550,,,Active
+FG-0720,Current,2026-12-01,HSE,Safety Advisor,Grande Prairie,Field,Day,Permanent,2022-01-01,59,85000,26,5,3,5,1,52,4,40,1,48,38250,,,Active
+FG-0721,Current,2026-12-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2023-05-01,43,132000,22,5,5,5,5,88,2,41,4,2,59400,,,Active
+FG-0722,Current,2026-12-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2017-10-01,110,122000,29,5,4,5,4,70,2,55,0,71,54900,,,Active
+FG-0723,Current,2026-12-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2021-10-01,62,140000,4,2,5,5,2,100,2,38,2,44,63000,,,Active
+FG-0724,Current,2026-12-01,HSE,Environmental Specialist,Calgary,Field,Day,Permanent,2024-07-01,29,106000,19,4,1,5,1,40,3,8,2,9,47700,,,Active
+FG-0725,Current,2026-12-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2014-02-01,154,100000,3,2,1,3,3,28,5,38,0,47,45000,,,Active
+FG-0726,Current,2026-12-01,Maintenance,Maintenance Technician,Grande Prairie,Field,Night,Permanent,2021-05-01,67,152000,24,3,1,1,3,44,5,59,0,60,68400,,,Active
+FG-0727,Current,2026-12-01,Maintenance,Reliability Engineer,Grande Prairie,Field,Night,Permanent,2019-04-01,92,73000,9,3,1,1,5,39,5,1,4,57,32850,,,Active
+FG-0728,Current,2026-12-01,Finance,Accountant,Fort McMurray,Office,Day,Permanent,2025-10-01,14,146000,13,4,5,3,5,87,5,46,1,12,65700,,,Active
+FG-0729,Current,2026-12-01,HSE,Environmental Specialist,Fort McMurray,Field,Day,Permanent,2018-01-01,107,141000,26,5,4,5,1,86,5,3,5,1,63450,,,Active
+FG-0730,Current,2026-12-01,Finance,Accountant,Calgary,Office,Day,Permanent,2018-06-01,102,111000,27,5,1,1,3,35,4,25,0,69,49950,,,Active
+FG-0731,Current,2026-12-01,Production,Process Engineer,Grande Prairie,Field,Day,Permanent,2025-03-01,21,101000,17,3,5,5,3,99,2,18,2,11,45450,,,Active
+FG-0732,Current,2026-12-01,Finance,Accountant,Grande Prairie,Office,Day,Permanent,2014-11-01,145,85000,9,4,3,5,3,81,4,7,0,46,38250,,,Active
+FG-0733,Current,2026-12-01,Corporate IT,IT Analyst,Grande Prairie,Office,Day,Permanent,2012-04-01,176,128000,30,5,1,5,1,50,4,49,0,14,57600,,,Active
+FG-0734,Current,2026-12-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2012-03-01,177,117000,26,3,2,5,4,40,5,27,2,59,52650,,,Active
+FG-0735,Current,2026-12-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2016-09-01,123,73000,19,3,4,2,2,67,4,7,1,33,32850,,,Active
+FG-0736,Current,2026-12-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2013-09-01,159,141000,12,3,4,2,1,76,3,38,5,55,63450,,,Active
+FG-0737,Current,2026-12-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2021-04-01,68,91000,9,4,2,1,4,59,2,9,2,55,40950,,,Active
+FG-0738,Current,2026-12-01,Corporate IT,Systems Engineer,Grande Prairie,Office,Day,Permanent,2026-01-01,11,94000,23,3,1,3,5,42,5,6,3,3,42300,,,Active
+FG-0739,Current,2026-12-01,Drilling,Drilling Engineer,Grande Prairie,Field,Day,Permanent,2018-01-01,107,77000,6,3,2,2,1,47,3,58,1,64,34650,,,Active
+FG-0740,Current,2026-12-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2020-03-01,81,92000,16,4,5,1,5,88,4,15,0,18,41400,,,Active
+FG-0741,Current,2026-12-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2022-02-01,58,156000,13,3,5,4,2,96,2,30,5,15,70200,,,Active
+FG-0742,Current,2026-12-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2019-04-01,92,109000,4,1,4,5,1,81,4,1,3,18,49050,,,Active
+FG-0743,Current,2026-12-01,Maintenance,Maintenance Technician,Grande Prairie,Field,Rotational,Permanent,2012-11-01,169,90000,27,4,4,5,4,56,4,10,1,3,40500,,,Active
+FG-0744,Current,2026-12-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2017-01-01,119,133000,0,1,4,5,4,100,5,37,2,24,59850,,,Active
+FG-0745,Current,2026-12-01,Finance,Accountant,Grande Prairie,Office,Day,Permanent,2024-06-01,30,156000,24,5,3,2,3,81,3,23,1,1,70200,,,Active
+FG-0746,Current,2026-12-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2014-04-01,152,155000,7,3,1,1,4,40,5,55,1,70,69750,,,Active
+FG-0747,Current,2026-12-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2023-01-01,47,87000,3,2,2,2,2,51,2,48,4,37,39150,,,Active
+FG-0748,Current,2026-12-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2018-11-01,97,101000,17,3,5,1,2,80,2,22,1,54,45450,,,Active
+FG-0749,Current,2026-12-01,HSE,Safety Advisor,Fort McMurray,Field,Day,Permanent,2024-09-01,27,154000,13,3,1,3,1,26,4,13,0,26,69300,,,Active
+FG-0750,Current,2026-12-01,HSE,Environmental Specialist,Fort McMurray,Field,Night,Permanent,2015-06-01,138,75000,25,5,2,2,4,59,5,55,4,37,33750,,,Active
+FG-0751,Current,2026-12-01,HSE,Safety Advisor,Fort McMurray,Field,Rotational,Permanent,2021-04-01,68,121000,28,4,4,1,1,92,5,22,1,9,54450,,,Active
+FG-0752,Current,2026-12-01,Production,Production Operator,Calgary,Field,Night,Permanent,2013-02-01,166,157000,18,4,1,1,4,50,4,32,1,9,70650,,,Active
+FG-0753,Current,2026-12-01,Corporate IT,Systems Engineer,Grande Prairie,Office,Day,Permanent,2015-04-01,140,108000,30,5,2,2,4,49,5,20,2,50,48600,,,Active
+FG-0754,Current,2026-12-01,Engineering,Mechanical Engineer,Fort McMurray,Office,Day,Permanent,2022-02-01,58,155000,27,4,4,4,4,94,2,1,1,10,69750,,,Active
+FG-0755,Current,2026-12-01,Finance,Accountant,Calgary,Office,Day,Permanent,2012-05-01,175,75000,9,2,5,5,5,100,2,15,1,44,33750,,,Active
+FG-0756,Current,2026-12-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2023-05-01,43,128000,21,4,1,2,5,33,5,34,3,7,57600,,,Active
+FG-0757,Current,2026-12-01,Corporate IT,IT Analyst,Fort McMurray,Office,Day,Permanent,2017-07-01,113,74000,8,3,4,5,2,60,4,60,4,7,33300,,,Active
+FG-0758,Current,2026-12-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2017-01-01,119,125000,2,2,4,3,5,83,4,39,2,25,56250,,,Active
+FG-0759,Current,2026-12-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2021-07-01,65,148000,17,3,2,1,4,62,5,29,5,59,66600,,,Active
+FG-0760,Current,2026-12-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2018-08-01,100,100000,29,4,1,3,2,33,2,13,2,62,45000,,,Active
+FG-0761,Current,2026-12-01,Corporate IT,IT Analyst,Fort McMurray,Office,Day,Permanent,2022-07-01,53,138000,4,2,4,1,3,86,2,60,3,6,62100,,,Active
+FG-0762,Current,2026-12-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2013-03-01,165,82000,15,4,5,4,5,80,3,8,0,33,36900,,,Active
+FG-0763,Current,2026-12-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2020-09-01,75,164000,5,2,2,2,3,46,5,52,2,6,73800,,,Active
+FG-0764,Current,2026-12-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2024-01-01,35,127000,24,4,3,2,1,52,3,31,3,28,57150,,,Active
+FG-0765,Current,2026-12-01,Human Resources,Recruitment Specialist,Calgary,Office,Day,Permanent,2020-09-01,75,99000,2,2,5,1,1,83,2,40,1,21,44550,,,Active
+FG-0766,Current,2026-12-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2020-05-01,79,95000,3,3,3,5,4,74,2,42,2,35,42750,,,Active
+FG-0767,Current,2026-12-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2018-04-01,104,135000,7,2,4,1,1,74,5,47,1,8,60750,,,Active
+FG-0768,Current,2026-12-01,Drilling,Drilling Engineer,Fort McMurray,Field,Day,Permanent,2015-03-01,141,161000,19,4,2,2,1,48,4,7,1,56,72450,,,Active
+FG-0769,Current,2026-12-01,HSE,Safety Advisor,Grande Prairie,Field,Day,Permanent,2016-06-01,126,72000,30,4,5,1,4,73,2,46,5,28,32400,,,Active
+FG-0770,Current,2026-12-01,Production,Production Operator,Grande Prairie,Field,Day,Permanent,2020-09-01,75,87000,5,2,1,3,4,50,5,20,4,28,39150,,,Active
+FG-0771,Current,2026-12-01,Finance,Accountant,Calgary,Office,Day,Permanent,2026-05-01,7,97000,2,2,3,4,5,69,5,42,3,6,43650,,,Active
+FG-0772,Current,2026-12-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2018-09-01,99,123000,23,3,1,2,3,48,3,39,1,53,55350,,,Active
+FG-0773,Current,2026-12-01,Maintenance,Maintenance Technician,Grande Prairie,Field,Rotational,Permanent,2024-09-01,27,98000,13,3,5,3,3,94,3,47,0,13,44100,,,Active
+FG-0774,Current,2026-12-01,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2024-11-01,25,151000,8,3,3,3,2,79,2,28,2,15,67950,,,Active
+FG-0775,Current,2026-12-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2013-05-01,163,146000,27,5,1,3,4,50,3,42,0,71,65700,,,Active
+FG-0776,Current,2026-12-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2016-07-01,125,143000,16,3,4,2,1,80,4,55,1,46,64350,,,Active
+FG-0777,Current,2026-12-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2013-04-01,164,158000,21,4,3,2,4,56,3,22,1,13,71100,,,Active
+FG-0778,Current,2026-12-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2012-04-01,176,128000,13,4,3,2,3,62,4,24,2,15,57600,,,Active
+FG-0779,Current,2026-12-01,HSE,Safety Advisor,Fort McMurray,Field,Day,Permanent,2021-05-01,67,74000,16,3,1,1,2,37,4,42,4,32,33300,,,Active
+FG-0780,Current,2026-12-01,Production,Production Operator,Fort McMurray,Field,Night,Permanent,2015-12-01,132,121000,13,2,4,1,2,95,2,27,1,57,54450,,,Active
+FG-0781,Current,2026-12-01,Drilling,Rig Technician,Grande Prairie,Field,Rotational,Permanent,2022-05-01,55,103000,13,4,2,2,5,59,4,35,1,25,46350,,,Active
+FG-0782,Current,2026-12-01,Finance,Accountant,Calgary,Office,Day,Permanent,2012-03-01,177,91000,0,3,5,4,5,100,2,45,2,42,40950,,,Active
+FG-0783,Current,2026-12-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2018-02-01,106,99000,3,2,1,3,5,54,3,29,5,14,44550,,,Active
+FG-0784,Current,2026-12-01,Finance,Accountant,Grande Prairie,Office,Day,Permanent,2017-07-01,113,159000,3,3,5,2,1,99,5,9,1,11,71550,,,Active
+FG-0785,Current,2026-12-01,Human Resources,Recruitment Specialist,Grande Prairie,Office,Day,Permanent,2024-03-01,33,123000,8,2,2,2,5,62,4,35,2,10,55350,,,Active
+FG-0786,Current,2026-12-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2026-02-01,10,124000,27,4,3,4,1,59,3,19,3,3,55800,,,Active
+FG-0787,Current,2026-12-01,Finance,Accountant,Fort McMurray,Office,Day,Permanent,2024-12-01,24,90000,25,3,4,4,3,75,2,11,2,18,40500,,,Active
+FG-0788,Current,2026-12-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2019-02-01,94,111000,23,4,2,1,3,52,5,49,3,20,49950,,,Active
+FG-0789,Current,2026-12-01,Drilling,Rig Technician,Fort McMurray,Field,Day,Permanent,2017-07-01,113,110000,18,2,2,1,4,40,5,12,1,49,49500,,,Active
+FG-0790,Current,2026-12-01,Drilling,Rig Technician,Fort McMurray,Field,Day,Permanent,2024-10-01,26,84000,28,4,5,4,4,97,5,16,1,2,37800,,,Active
+FG-0791,Current,2026-12-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Night,Permanent,2018-09-01,99,115000,23,3,1,2,1,73,4,51,2,32,51750,,,Active
+FG-0792,Current,2026-12-01,Maintenance,Maintenance Technician,Grande Prairie,Field,Night,Permanent,2014-07-01,149,77000,4,1,1,1,4,31,3,58,2,37,34650,,,Active
+FG-0793,Current,2026-12-01,HSE,Safety Advisor,Fort McMurray,Field,Day,Permanent,2015-01-01,143,132000,29,4,5,4,4,98,4,16,0,45,59400,,,Active
+FG-0794,Current,2026-12-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2015-05-01,139,133000,19,4,3,3,5,65,4,49,3,10,59850,,,Active
+FG-0795,Current,2026-12-01,Engineering,Mechanical Engineer,Calgary,Office,Day,Permanent,2014-06-01,150,142000,28,5,1,3,4,41,4,18,1,57,63900,,,Active
+FG-0796,Current,2026-12-01,Logistics,Supply Chain Analyst,Grande Prairie,Office,Day,Permanent,2024-05-01,31,142000,22,3,5,3,4,85,2,31,1,11,63900,,,Active
+FG-0797,Current,2026-12-01,Finance,Accountant,Calgary,Office,Day,Permanent,2021-11-01,61,138000,7,2,3,1,3,67,4,7,4,37,62100,,,Active
+FG-0798,Current,2026-12-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Day,Permanent,2014-05-01,151,97000,3,1,2,4,2,45,3,0,0,6,43650,,,Active
+FG-0799,Current,2026-12-01,Drilling,Rig Technician,Fort McMurray,Field,Night,Permanent,2014-04-01,152,108000,22,4,4,4,5,80,2,51,2,18,48600,,,Active
+FG-0800,Current,2026-12-01,HSE,Environmental Specialist,Fort McMurray,Field,Day,Permanent,2018-06-01,102,150000,26,5,1,1,3,47,5,8,4,42,67500,,,Active
+FG-0801,Current,2026-12-01,Engineering,Project Engineer,Fort McMurray,Office,Day,Permanent,2017-04-01,116,89000,28,4,1,4,3,52,3,17,0,30,40050,,,Active
+FG-0802,Current,2026-12-01,Human Resources,Recruitment Specialist,Grande Prairie,Office,Day,Permanent,2017-10-01,110,132000,22,3,5,1,5,80,5,33,6,61,59400,,,Active
+FG-0803,Current,2026-12-01,Human Resources,Recruitment Specialist,Fort McMurray,Office,Day,Permanent,2020-03-01,81,134000,24,3,3,2,2,63,4,31,2,5,60300,,,Active
+FG-0804,Current,2026-12-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2017-06-01,114,83000,24,4,1,5,4,52,3,31,1,48,37350,,,Active
+FG-0805,Current,2026-12-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2019-08-01,88,162000,7,2,2,3,1,66,3,10,3,65,72900,,,Active
+FG-0806,Current,2026-12-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2021-07-01,65,158000,21,3,3,5,2,63,5,29,2,31,71100,,,Active
+FG-0807,Current,2026-12-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Rotational,Permanent,2023-05-01,43,90000,4,2,4,3,2,71,4,54,2,1,40500,,,Active
+FG-0808,Current,2026-12-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2014-05-01,151,154000,4,1,1,4,3,40,4,38,2,15,69300,,,Active
+FG-0809,Current,2026-12-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Day,Permanent,2022-02-01,58,78000,22,4,5,1,4,98,2,54,2,26,35100,,,Active
+FG-0810,Current,2026-12-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2018-08-01,100,79000,16,3,5,5,3,92,2,35,2,10,35550,,,Active
+FG-0811,Current,2026-12-01,HSE,Environmental Specialist,Grande Prairie,Field,Rotational,Permanent,2011-12-01,180,132000,12,2,2,1,4,52,4,57,1,59,59400,,,Active
+FG-0812,Current,2026-12-01,Maintenance,Maintenance Technician,Grande Prairie,Field,Day,Permanent,2024-12-01,24,94000,10,2,3,1,5,84,5,20,1,9,42300,,,Active
+FG-0813,Current,2026-12-01,HSE,Environmental Specialist,Fort McMurray,Field,Night,Permanent,2025-04-01,20,85000,27,5,1,2,4,33,5,34,2,11,38250,,,Active
+FG-0814,Current,2026-12-01,Production,Production Operator,Fort McMurray,Field,Day,Permanent,2014-08-01,148,93000,24,3,1,5,5,43,5,50,7,50,41850,,,Active
+FG-0815,Current,2026-12-01,HSE,Safety Advisor,Grande Prairie,Field,Rotational,Permanent,2023-09-01,39,154000,12,3,4,2,4,67,4,1,1,20,69300,,,Active
+FG-0816,Current,2026-12-01,Production,Production Operator,Fort McMurray,Field,Rotational,Permanent,2025-06-01,18,97000,13,3,3,2,4,64,2,40,3,0,43650,,,Active
+FG-0817,Current,2026-12-01,Production,Process Engineer,Fort McMurray,Field,Day,Permanent,2012-11-01,169,136000,28,4,3,5,5,64,3,58,5,22,61200,,,Active
+FG-0818,Current,2026-12-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Rotational,Permanent,2016-05-01,127,130000,8,2,5,1,3,96,5,15,4,57,58500,,,Active
+FG-0819,Current,2026-12-01,Drilling,Drilling Engineer,Fort McMurray,Field,Day,Permanent,2018-06-01,102,142000,4,3,4,3,2,94,5,30,3,35,63900,,,Active
+FG-0820,Current,2026-12-01,Corporate IT,IT Analyst,Grande Prairie,Office,Day,Permanent,2018-07-01,101,133000,0,2,5,5,4,91,2,56,1,35,59850,,,Active
+FG-0821,Current,2026-12-01,Engineering,Project Engineer,Calgary,Office,Day,Permanent,2013-09-01,159,148000,25,4,2,3,5,56,5,1,1,36,66600,,,Active
+FG-0822,Current,2026-12-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Night,Permanent,2018-02-01,106,84000,25,5,4,2,5,80,5,2,3,59,37800,,,Active
+FG-0823,Current,2026-12-01,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2024-09-01,27,133000,19,4,5,2,1,84,3,21,2,6,59850,,,Active
+FG-0824,Current,2026-12-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2026-06-01,6,83000,27,4,4,5,5,72,5,23,5,3,37350,,,Active
+FG-0825,Current,2026-12-01,Corporate IT,IT Analyst,Calgary,Office,Day,Permanent,2025-10-01,14,85000,3,3,5,4,3,96,2,52,2,1,38250,,,Active
+FG-0826,Current,2026-12-01,Drilling,Rig Technician,Grande Prairie,Field,Night,Permanent,2021-03-01,69,151000,18,3,5,3,3,91,2,40,1,61,67950,,,Active
+FG-0827,Current,2026-12-01,Maintenance,Reliability Engineer,Fort McMurray,Field,Day,Permanent,2014-05-01,151,111000,1,3,3,1,5,73,3,43,3,56,49950,,,Active
+FG-0828,Current,2026-12-01,Logistics,Supply Chain Analyst,Calgary,Office,Day,Permanent,2024-06-01,30,100000,28,5,3,5,1,88,4,11,1,12,45000,,,Active
+FG-0829,Current,2026-12-01,Corporate IT,Systems Engineer,Calgary,Office,Day,Permanent,2023-11-01,37,138000,19,3,1,1,2,35,3,8,1,15,62100,,,Active
+FG-0830,Current,2026-12-01,HSE,Safety Advisor,Fort McMurray,Field,Night,Permanent,2016-03-01,129,82000,28,4,1,1,1,35,4,51,2,66,36900,,,Active
+FG-0831,Current,2026-12-01,Finance,Accountant,Calgary,Office,Day,Permanent,2022-12-01,48,161000,29,5,5,3,2,88,3,21,3,29,72450,,,Active
+FG-0832,Current,2026-12-01,Corporate IT,Systems Engineer,Grande Prairie,Office,Day,Permanent,2012-07-01,173,124000,20,2,2,2,2,49,5,46,1,41,55800,,,Active
+FG-0833,Current,2026-12-01,Maintenance,Maintenance Technician,Fort McMurray,Field,Night,Permanent,2024-07-01,29,148000,19,2,2,2,1,39,4,9,5,22,66600,,,Active
+FG-0834,Current,2026-12-01,HSE,Environmental Specialist,Fort McMurray,Field,Rotational,Permanent,2015-02-01,142,72000,11,3,2,4,2,51,4,6,7,34,32400,,,Active
+FG-0835,Current,2026-12-01,Production,Production Operator,Grande Prairie,Field,Day,Permanent,2020-08-01,76,115000,11,3,2,5,5,65,5,18,2,13,51750,,,Active
+FG-0836,Current,2026-12-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2019-05-01,91,108000,21,4,5,5,3,100,4,10,4,42,48600,,,Active
+FG-0837,Current,2026-12-01,Drilling,Rig Technician,Fort McMurray,Field,Rotational,Permanent,2024-02-01,34,122000,24,5,3,5,5,100,2,53,3,2,54900,,,Active
+FG-0838,Current,2026-12-01,Drilling,Drilling Engineer,Fort McMurray,Field,Rotational,Permanent,2020-02-01,82,150000,9,3,1,4,2,48,3,5,0,72,67500,,,Active
+FG-0839,Current,2026-12-01,Finance,Financial Analyst,Calgary,Office,Day,Permanent,2019-08-01,88,125000,8,3,1,4,5,31,2,31,4,10,56250,,,Active
+FG-0840,Current,2026-12-01,Drilling,Drilling Engineer,Fort McMurray,Field,Day,Permanent,2013-05-01,163,103000,11,3,4,3,4,81,2,20,1,12,46350,,,Active
+FG-0841,Recent Exit,2026-10-31,Human Resources,HR Advisor,Calgary,Office,Day,Permanent,2021-04-30,66,108000,10,3,3,2,1,71,4,40,1,6,48600,1,2026-11-06,Resigned
+FG-0842,Recent Exit,2026-10-31,Logistics,Supply Chain Analyst,Fort McMurray,Office,Day,Permanent,2014-06-30,148,116000,5,2,3,1,4,61,5,23,1,40,52200,1,2026-11-17,Resigned
+FG-0843,Recent Exit,2026-10-31,Logistics,Logistics Coordinator,Calgary,Office,Day,Permanent,2023-03-31,43,121000,12,3,2,4,2,33,5,57,1,19,54450,1,2026-11-26,Resigned
